@@ -2,10 +2,143 @@
  "meta": {
   "day": "Édition du 27 novembre 2026",
   "sources_count": 35,
-  "updated": "2026-11-28T05:11:00.987Z",
-  "version": 32
+  "updated": "2026-11-29T05:11:21.518Z",
+  "version": 33
  },
  "items": [
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 3,
+  "qualite_source": 4,
+  "secteur": "grande distribution",
+  "sous_theme": "prix en rayon",
+  "utilite": 3
+ },
+ "iso": "2026-11-28T22:07:22.000Z",
+ "lang": "fr",
+ "resume": "À l’approche de Noël, les emballages festifs et éditions limitées attirent les consommateurs en supermarché. Certains produits coûtent pourtant plus cher que leur version classique, à produit identique.",
+ "rubrique": "Commerce",
+ "source": "franceinfo — Économie",
+ "titre": "\"On se fait tous un peu avoir\" : À Noël, les emballages festifs font grimper les prix en rayon",
+ "url": "https://www.franceinfo.fr/economie/on-se-fait-tous-un-peu-avoir-a-noel-les-emballages-festifs-font-grimper-les-prix-en-rayon_8305122.html#xtor=RSS-3-%5Beconomie%5D"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "grande distribution",
+  "sous_theme": "prix alimentaires",
+  "utilite": 3
+ },
+ "iso": "2026-11-28T22:52:29.000Z",
+ "lang": "fr",
+ "resume": "Serge Papin juge inévitable la hausse alimentaire : l’Insee relève +1,3 % sur un an en novembre, et +9,4 % pour les produits frais face à novembre 2025.",
+ "rubrique": "Commerce",
+ "source": "Le Monde — Économie",
+ "titre": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
+ "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 4,
+  "profondeur": 3,
+  "qualite_source": 3,
+  "secteur": "commerce",
+  "sous_theme": "promotions commerciales",
+  "utilite": 3
+ },
+ "iso": "2026-11-28T18:26:00.000Z",
+ "lang": "en",
+ "resume": "Des remises importantes et des offres d’appel ont attiré les clients en magasin au Black Friday 2026 ; les consommateurs ont acheté et pris plaisir à l’événement.",
+ "rubrique": "Commerce",
+ "source": "Retail Dive",
+ "titre": "Winners and losers of Black Friday 2026",
+ "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "enquête",
+  "nouveaute": 4,
+  "profondeur": 4,
+  "qualite_source": 4,
+  "secteur": "tourisme",
+  "sous_theme": "locations touristiques",
+  "utilite": 3
+ },
+ "iso": "2026-11-29T05:00:52.000Z",
+ "lang": "fr",
+ "resume": "Le Monde a dénombré pour la première fois les milliers d’annonces illégales à Paris, dans un contexte de grave crise du logement. La complicité passive des plateformes facilite le contournement de la loi.",
+ "rubrique": "Régulation",
+ "source": "Le Monde — Économie",
+ "titre": "Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer",
+ "url": "https://www.lemonde.fr/societe/video/2026/11/29/fraude-sur-airbnb-enquete-sur-les-milliers-d-annonces-illegales-que-la-plateforme-laisse-prosperer_6816241_3224.html"
+},
+{
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "automobile",
+  "sous_theme": "batteries électriques",
+  "utilite": 2
+ },
+ "iso": "2026-11-28T18:00:00.000Z",
+ "lang": "fr",
+ "resume": "Les voitures électriques progressent en Guadeloupe, mais faute de recyclage et de transport adaptés, des batteries en fin de vie s’accumulent sur l’archipel.",
+ "rubrique": "Recharge",
+ "source": "Automobile Propre",
+ "titre": "En Guadeloupe, les batteries des voitures électriques deviennent un problème",
+ "url": "https://www.bevolt.com/fr-fr/automobile/actualites/batterie/353365-en-guadeloupe-les-batteries-des-voitures-electriques-deviennent-un-probleme"
+},
+{
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "technologie",
+  "sous_theme": "contentieux technologique",
+  "utilite": 2
+ },
+ "iso": "2026-11-28T17:46:47.000Z",
+ "lang": "en",
+ "resume": "Après qu’Apple a poursuivi OpenAI cet été, OpenAI riposte par une action reconventionnelle, accusant Apple de pressions illégales sur ses fournisseurs.",
+ "rubrique": "Régulation",
+ "source": "TechCrunch",
+ "titre": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+ "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "restauration",
+  "sous_theme": "expérience client",
+  "utilite": 3
+ },
+ "iso": "2026-11-28T22:21:20.000Z",
+ "lang": "fr",
+ "resume": "En Sardaigne, 15 restaurateurs ont testé un mois l’incitation à ranger les téléphones à table, favorisant les échanges. En France, l’interdiction inspire certains établissements et peut augmenter l’addition.",
+ "rubrique": "Commerce",
+ "source": "franceinfo — Économie",
+ "titre": "Téléphone à table : en Sardaigne, certains restaurants tentent une expérience pour reconnecter les clients",
+ "url": "https://www.franceinfo.fr/economie/telephone-a-table-en-sardaigne-certains-restaurants-tentent-une-experience-pour-reconnecter-les-clients_8305131.html#xtor=RSS-3-%5Beconomie%5D"
+},
 {
   "a_retenir": true,
   "attrs": {
