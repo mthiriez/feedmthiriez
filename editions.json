@@ -2,10 +2,162 @@
  "meta": {
   "day": "Édition du 29 novembre 2026",
   "sources_count": 35,
-  "updated": "2026-11-29T05:11:21.518Z",
-  "version": 33
+  "updated": "2026-11-30T05:13:53.723Z",
+  "version": 34
  },
  "items": [
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "étude",
+  "nouveaute": 3,
+  "profondeur": 3,
+  "qualite_source": 4,
+  "secteur": "Commerce et retail media",
+  "sous_theme": "Canaux de vente propriétaires",
+  "utilite": 4
+ },
+ "iso": "2026-11-30T05:01:00.000Z",
+ "lang": "en",
+ "resume": "Selon une enquête auprès de 90 professionnels des marques et enseignes, l’usage prévu des sites e-commerce propriétaires pour les fêtes 2026 est de 46% (69% en 2025), celui des magasins de 60% (84%).",
+ "rubrique": "Adtech",
+ "source": "Digiday",
+ "titre": "D+ Research: Brands’ focus on owned channels wavers for the 2026 holiday season",
+ "url": "https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Médias et édition numérique",
+  "sous_theme": "Licences IA des éditeurs",
+  "utilite": 3
+ },
+ "iso": "2026-11-30T05:01:00.000Z",
+ "lang": "en",
+ "resume": "Condé Nast a conclu avec Meta un accord pluriannuel de licence de contenus pour l’IA, annoncé lors d’une réunion interne réunissant environ 5 000 personnes; modalités inconnues.",
+ "rubrique": "IA",
+ "source": "Digiday",
+ "titre": "Condé Nast strikes AI licensing deal with Meta",
+ "url": "https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "étude",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Marketing digital et commerce",
+  "sous_theme": "Contenus de créateurs",
+  "utilite": 3
+ },
+ "iso": "2026-11-30T05:00:00.000Z",
+ "lang": "en",
+ "resume": "Sur janvier-octobre 2026, 2 198 publications et 20 campagnes montrent des gains pour les Reels Instagram, les démonstrations produit et les hashtags de marque.",
+ "rubrique": "Contenus",
+ "source": "Modern Retail",
+ "titre": "Instagram Reels and product demos are coming out ahead in creator content",
+ "url": "https://www.modernretail.co/marketing/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "interview",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Publicité et médias",
+  "sous_theme": "IA dans la prospection commerciale",
+  "utilite": 3
+ },
+ "iso": "2026-11-29T23:05:00.000Z",
+ "lang": "fr",
+ "resume": "Depuis quatre ans, la régie indépendante Ketil intègre l’IA à toute sa chaîne commerciale, de l’identification des prospects à la préparation des rendez-vous, indique son président Vincent Buffin.",
+ "rubrique": "Retail media",
+ "source": "The Media Leader FR",
+ "titre": "Ketil mise sur le « commercial augmenté » par l’IA pour séduire les petits annonceurs",
+ "url": "https://fr.themedialeader.com/ketil-mise-sur-le-commercial-augmente-par-lia-pour-seduire-les-petits-annonceurs"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Marketing digital et commerce",
+  "sous_theme": "Campagnes CRM du Black Friday",
+  "utilite": 2
+ },
+ "iso": "2026-11-29T22:07:00.000Z",
+ "lang": "fr",
+ "resume": "Depuis le 26 novembre, Klaviyo a comptabilisé 4,68 milliards de messages envoyés et 675,2 millions de dollars de chiffre d’affaires attribué, selon son tableau de bord.",
+ "rubrique": "Mesure",
+ "source": "The Media Leader FR",
+ "titre": "4,68 milliards de messages envoyés via Klaviyo pour le Black Friday",
+ "url": "https://fr.themedialeader.com/468-milliards-de-messages-envoyes-via-klaviyo-pour-le-black-friday"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Commerce électronique",
+  "sous_theme": "Assistant shopping conversationnel",
+  "utilite": 4
+ },
+ "iso": "2026-11-29T21:16:02.000Z",
+ "lang": "fr",
+ "resume": "Alexa Shopping, qui a remplacé Rufus lancé en février 2024, étend progressivement sa présence à l’ensemble des activités d’Amazon, malgré l’attention portée aux modèles fondationnels d’intelligence artificielle.",
+ "rubrique": "IA",
+ "source": "Viuz",
+ "titre": "Alexa Shopping : la révolution silencieuse",
+ "url": "https://viuz.com/2026/11/29/alexa-shopping-la-revolution-silencieuse/?utm_source=rss&utm_medium=rss&utm_campaign=alexa-shopping-la-revolution-silencieuse"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Commerce et distribution",
+  "sous_theme": "Prospectus et drive-to-store",
+  "utilite": 4
+ },
+ "iso": "2026-11-29T21:07:20.000Z",
+ "lang": "fr",
+ "resume": "Oui Pub marque le point de départ d’une mutation de la distribution, alors que le reach des prospectus papier baisse, leurs coûts de diffusion augmentent et les usages évoluent.",
+ "rubrique": "Adtech",
+ "source": "Viuz",
+ "titre": "Content to Commerce : Teract et Leboncoin réinventent le tract publicitaire et le drive-to-store",
+ "url": "https://viuz.com/2026/11/29/content-to-commerce-teract-et-leboncoin-reinventent-le-tract-publicitaire-et-le-drive-to-store/?utm_source=rss&utm_medium=rss&utm_campaign=content-to-commerce-teract-et-leboncoin-reinventent-le-tract-publicitaire-et-le-drive-to-store"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Médias numériques et marketing par courriel",
+  "sous_theme": "Plateformes de newsletters",
+  "utilite": 3
+ },
+ "iso": "2026-11-29T20:20:12.000Z",
+ "lang": "en",
+ "resume": "Substack ralentit en croissance, Beehiiv manque son objectif de revenus au troisième trimestre ; les taux d’ouverture reculent de 34 % à 33 % depuis début 2025.",
+ "rubrique": "Contenus",
+ "source": "TechCrunch",
+ "titre": "Is the newsletter business slowing down?",
+ "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down"
+},
 {
  "a_retenir": true,
  "attrs": {
