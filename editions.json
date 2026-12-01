@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 30 novembre 2026",
+  "day": "Édition du 1er décembre 2026",
   "sources_count": 35,
-  "updated": "2026-11-30T05:13:53.723Z",
-  "version": 34
+  "updated": "2026-12-01T05:12:08.421Z",
+  "version": 35
  },
  "items": [
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce et retail media",
+  "sous_theme": "Trafic issu de l’IA",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "Selon Valiuz, les visites provenant des assistants conversationnels d’IA ont davantage augmenté pendant le Black Friday chez les enseignes de la famille Mulliez que l’an dernier.",
+ "rubrique": "IA",
+ "source": "Journal du Net",
+ "titre": "Black Friday : le trafic IA continue sa progression chez les enseignes de la famille Mulliez",
+ "url": "https://www.journaldunet.com/retail/1559429-black-friday-le-trafic-ia-continue-sa-progression-chez-les-enseignes-de-la-famille-mulliez/"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce alimentaire",
+  "sous_theme": "Campagne de marque",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "Havas Commerce a lancé sa première campagne pour Monoprix Gourmet, qui célèbre 40 ans avec 40 nouveautés et une hausse des ventes supérieure à 20 %.",
+ "rubrique": "Commerce",
+ "source": "The Media Leader FR",
+ "titre": "Monoprix Gourmet fête ses 40 ans avec Havas Commerce",
+ "url": "https://fr.themedialeader.com/monoprix-gourmet-fete-ses-40-ans-avec-havas-commerce/"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Négociations commerciales",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "Les négociations entre industriels et distributeurs s’ouvrent le 1er décembre, dans un contexte de tensions sur le pouvoir d’achat et de hausses tarifaires annoncées pour 2027.",
+ "rubrique": "Commerce",
+ "source": "https://www.challenges.fr/rss.xml",
+ "titre": "« De qui se moque-t-on ? » : industriels et distributeurs se préparent à un bras de fer sur les prix lors des négociations commerciales",
+ "url": "https://www.challenges.fr/entreprise/commerce-et-distribution/de-qui-se-moque-t-on-industriels-et-distributeurs-se-preparent-a-un-bras-de-fer-sur-les-prix-lors-des-negociations-commerciales_647300"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Publicité extérieure numérique",
+  "sous_theme": "DOOH en restauration",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "MediaBar déploie un réseau DOOH dans plus de 500 bars et restaurants de 22 villes françaises ; son activité a plus que doublé en deux ans.",
+ "rubrique": "Adtech",
+ "source": "The Media Leader FR",
+ "titre": "MediaBar : les bars et restaurants au cœur des stratégies DOOH des marques",
+ "url": "https://fr.themedialeader.com/mediabar-les-bars-et-restaurants-au-coeur-des-strategies-dooh-des-marques/"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Commerce et intelligence artificielle",
+  "sous_theme": "Vidéo et commerce agentique",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "Photoroom accélère dans la vidéo, dans un contexte de transformation du commerce agentique, selon un article consacré aux évolutions de l’intelligence artificielle.",
+ "rubrique": "IA",
+ "source": "https://www.maddyness.com/feed/",
+ "titre": "IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique",
+ "url": "https://www.maddyness.com/?p=1445074"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Distribution alimentaire",
+  "sous_theme": "Négociations commerciales",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "À partir du 1er décembre, industriels et grandes enseignes négocieront les prix d’achat des supermarchés ; une PME de fruits secs souhaite augmenter ses tarifs.",
+ "rubrique": "Commerce",
+ "source": "franceinfo — Économie",
+ "titre": "\"On a des intérêts qui sont parfois contradictoires avec eux\" : les négociations entre industriels et grandes enseignes s'ouvriront le 1er décembre",
+ "url": "https://www.franceinfo.fr/economie/on-a-des-interets-qui-sont-parfois-contradictoires-avec-eux-les-negociations-entre-industriels-et-grandes-enseignes-s-ouvriront-le-1er-decembre_8307555.html#xtor=RSS-3-%5Beconomie%5D"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Consommation de Noël",
+  "utilite": 4
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "Selon le baromètre de Dons Solidaires, 53 % des parents réduisent d’autres achats pour Noël. Face à l’inflation, ils privilégient cadeaux utiles, seconde main et associations, sollicitées par 15 %.",
+ "rubrique": "Commerce",
+ "source": "franceinfo — Économie",
+ "titre": "53 % des parents vont se priver d'autres achats pour préserver la fête de Noël selon un baromètre de \"Dons Solidaires\"",
+ "url": "https://www.franceinfo.fr/economie/53-des-parents-vont-se-priver-d-autres-achats-pour-preserver-la-fete-de-noel-selon-un-barometre-de-dons-solidaires_8307606.html#xtor=RSS-3-%5Beconomie%5D"
+},
+{
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Intelligence artificielle",
+  "sous_theme": "Validation humaine",
+  "utilite": 3
+ },
+ "iso": "2026-12-01T05:12:08.421Z",
+ "lang": "fr",
+ "resume": "L’article traite de l’usage d’agents d’intelligence artificielle dans les très petites entreprises et de la place à accorder à la validation humaine.",
+ "rubrique": "IA",
+ "source": "https://www.maddyness.com/feed/",
+ "titre": "Agents IA dans les TPE : où placer la validation humaine ?",
+ "url": "https://www.maddyness.com/?p=1444886"
+},
 {
  "a_retenir": true,
  "attrs": {
