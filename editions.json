@@ -1,11 +1,145 @@
 {
  "meta": {
-  "day": "Édition du 1er décembre 2026",
+  "day": "Édition du 2 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-01T05:12:08.421Z",
-  "version": 35
+  "updated": "2026-12-02T05:20:00.000Z",
+  "version": 36
  },
  "items": [
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-01T17:59:26.000Z",
+ "titre": "60% of grocery delivery consumers are ordering more",
+ "resume": "Selon l’article, 60 % des consommateurs de livraison alimentaire commandent davantage, tandis que 28 % utilisent l’intelligence artificielle pour les aider dans leurs achats.",
+ "url": "https://www.supermarketnews.com/grocery-trends-data/60-of-grocery-delivery-consumers-are-ordering-more",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "résultats",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce alimentaire et livraison",
+  "sous_theme": "Livraison et IA",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-02T05:01:00.000Z",
+ "titre": "TikTok Shop shines during the Black Friday weekend",
+ "resume": "Après plusieurs années d’expérimentation sur la plateforme, de grandes entreprises, dont Best Buy et Ulta, ont investi dans des vitrines TikTok Shop avant les fêtes.",
+ "url": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce et retail media",
+  "sous_theme": "Boutiques sociales",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-01T17:35:00.000Z",
+ "titre": "Are employees retailers’ best brand ambassadors?",
+ "resume": "Marketing Dive examine comment les enseignes de commerce de détail mobilisent leurs salariés comme ambassadeurs de marque, à travers le cas de Gap Inc.",
+ "url": "https://www.marketingdive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/876025/",
+ "source": "Marketing Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Ambassadeurs salariés",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-01T22:30:48.000Z",
+ "titre": "L’intelligence artificielle, la nouvelle arme des commerçants contre le vol",
+ "resume": "Des commerçants utilisent des caméras dotées d’intelligence artificielle qui les alertent lorsqu’un geste est jugé suspect ; l’article interroge la fiabilité de ces dispositifs.",
+ "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-intelligence-artificielle-la-nouvelle-arme-des-commercants-contre-le-vol_8310144.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 5,
+  "secteur": "Commerce et distribution",
+  "sous_theme": "Vidéosurveillance intelligente",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-01T22:50:00.000Z",
+ "titre": "71% des Français tiennent aux courses de Noël en magasin",
+ "resume": "Une étude d’Ingenico indique que 71 % des Français choisiraient de faire leurs courses de Noël en magasin, même si tous les achats étaient disponibles en ligne.",
+ "url": "https://fr.themedialeader.com/71-des-francais-tiennent-aux-courses-de-noel-en-magasin/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "étude",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce et retail",
+  "sous_theme": "achats de Noël",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-01T21:33:49.000Z",
+ "titre": "Best Buy is selling physical movies in stores again",
+ "resume": "Après avoir cessé de vendre des films physiques dans ses magasins en 2024, Best Buy reprend désormais leur commercialisation dans ses points de vente.",
+ "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+ "source": "The Verge",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Films physiques",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-02T05:00:02.000Z",
+ "titre": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
+ "resume": "Plus de 300 scientifiques et 141 associations présentent aux candidats à la présidentielle des propositions pour une alimentation saine et durable, notamment l’encadrement des marges des distributeurs et industriels.",
+ "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce et distribution",
+  "sous_theme": "Encadrement des marges",
+  "utilite": 3
+ }
+},
+
 {
  "a_retenir": true,
  "attrs": {
