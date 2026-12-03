@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 2 décembre 2026",
+  "day": "Édition du 3 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-02T05:20:00.000Z",
-  "version": 36
+  "updated": "2026-12-03T05:10:00.000Z",
+  "version": 37
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-02T22:45:00.000Z",
+ "titre": "Valiuz reste la première régie retail media selon Médiamétrie",
+ "resume": "Le classement mensuel publié par Médiamétrie place Valiuz en tête des régies retail media françaises en octobre, avec 35,3 millions de visiteurs uniques.",
+ "url": "https://fr.themedialeader.com/valiuz-reste-la-premiere-regie-retail-media-selon-mediametrie",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "résultat",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce et publicité",
+  "sous_theme": "Classement des régies retail media",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-02T17:20:38.000Z",
+ "titre": "Adeo accélère les campagnes marketing menées avec ses données clients",
+ "resume": "Adeo déploie une nouvelle plateforme de données clients (CDP) fournie par Hightouch afin de réduire de plusieurs jours à quelques heures la création d’audiences marketing et d’accélérer ses campagnes.",
+ "url": "https://www.larevuedudigital.com/adeo-accelere-ses-campagnes-marketing-grace-a-ses-donnees-clients",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité technologique",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce et distribution",
+  "sous_theme": "Données clients marketing",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-02T22:48:00.000Z",
+ "titre": "Retail media : Alliance Digitale recense 40 000 écrans DOOH en magasin",
+ "resume": "Alliance Digitale publie la deuxième édition de son Panorama de l’Activation Retail Media In-Store, qui recense près de 40 000 écrans DOOH en magasin.",
+ "url": "https://fr.themedialeader.com/retail-media-in-store-40-000-ecrans-dooh-recenses-par-alliance-digitale",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Publication d’un panorama",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce et retail media",
+  "sous_theme": "Écrans DOOH en magasin",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-02T17:11:00.000Z",
+ "titre": "Signet is focused on value this holiday season. And it’s working.",
+ "resume": "Signet mise sur la valeur aux fêtes ; les consommateurs achètent plus tard et privilégient ce critère. Les refontes des sites de ses principales marques montrent des résultats.",
+ "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité commerciale",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de bijouterie",
+  "sous_theme": "Valeur et sites web",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-02T19:44:50.000Z",
+ "titre": "How CPG brands use AI to produce campaign-ready assets at scale",
+ "resume": "L’article examine l’usage de l’IA pour produire des créations de campagne à grande échelle. Avant de revoir son processus, MegaFood consacrait plus de 80 heures aux variantes payantes de 15 produits, tout en devant produire des pages produit, des contenus Amazon et des créations adaptées aux distributeurs.",
+ "url": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/&digidaydis&rss&general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Article de cas d’usage",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Biens de consommation",
+  "sous_theme": "Production créative par IA",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-03T05:00:00.000Z",
+ "titre": "Why founders are sliding into customer inboxes this holiday season",
+ "resume": "Pendant les fêtes, des fondateurs et dirigeants du commerce envoient des courriels personnels aux clients pour se démarquer des promotions, recueillir leurs retours et renforcer leur fidélité.",
+ "url": "https://www.modernretail.co/marketing/founders-personal-emails-customer-inboxes-holiday-promos/&modernretaildis&rss&general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Pratique commerciale",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Communication client directe",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-03T05:00:00.000Z",
+ "titre": "Bloomingdale's and Bluemercury lead the way at Macy's, Inc. as higher-income consumers drive sales growth",
+ "resume": "Bloomingdale’s et Bluemercury croissent à un chiffre, compensant les ventes stables de Macy’s, tandis que les consommateurs aisés privilégient sacs de créateurs, soins et parfums haut de gamme.",
+ "url": "https://www.modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth/&modernretaildis&rss&general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Résultats trimestriels",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Ventes des enseignes premium",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-02T19:23:05.000Z",
+ "titre": "Dairy retailers face a call to action",
+ "resume": "L’article indique que l’évolution des comportements des consommateurs oblige les distributeurs de produits laitiers à revoir leurs mesures de merchandising, sans préciser les actions envisagées.",
+ "url": "https://www.supermarketnews.com/dairy/dairy-retailers-face-a-call-to-action",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Article d’actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce alimentaire",
+  "sous_theme": "Merchandising des produits laitiers",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Commerce",
  "iso": "2026-12-01T17:59:26.000Z",
