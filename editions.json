@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 3 décembre 2026",
+  "day": "Édition du 4 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-03T05:10:00.000Z",
-  "version": 37
+  "updated": "2026-12-04T05:12:09.834Z",
+  "version": 38
  },
  "items": [
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-03T22:30:00.000Z",
+ "titre": "Criteo et Olyzon relient la TV connectée à la performance",
+ "resume": "Criteo et Olyzon associent la télévision connectée à des objectifs de performance publicitaire. L’extrait n’étant pas fourni, les modalités de cette initiative ne sont pas précisées.",
+ "url": "https://fr.themedialeader.com/criteo-et-olyzon-relient-la-tv-connectee-a-la-performance",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech et publicité numérique",
+  "sous_theme": "TV connectée et performance publicitaire",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-04T05:01:00.000Z",
+ "titre": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+ "resume": "La multiplication des assistants d’achat fondés sur l’IA pousse les distributeurs à chercher comment reprendre le contrôle du parcours d’achat et de la conversion.",
+ "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Distribution et retail media",
+  "sous_theme": "Assistants d’achat IA et parcours client",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-03T22:28:00.000Z",
+ "titre": "PubMatic triple les impressions payantes grâce à la conteneurisation",
+ "resume": "PubMatic affirme avoir triplé le volume d’impressions publicitaires payantes grâce à la conteneurisation, une évolution de son infrastructure adtech dont les modalités ne sont pas précisées.",
+ "url": "https://fr.themedialeader.com/pubmatic-triple-les-impressions-payantes-grace-a-la-conteneurisation",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Résultat",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech",
+  "sous_theme": "Conteneurisation et infrastructure publicitaire",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-03T19:51:07.000Z",
+ "titre": "Zeta Global's Shopping Spree Continues With Tealium",
+ "resume": "Zeta Global acquiert Tealium, spécialiste des plateformes de données clients, dans le cadre de son expansion dans les technologies marketing et l’activation des données.",
+ "url": "https://www.adexchanger.com/platforms/zeta-globals-shopping-spree-continues-with-tealium",
+ "source": "AdExchanger",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce d’acquisition",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech",
+  "sous_theme": "Acquisition d’une plateforme de données clients",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-03T18:26:11.000Z",
+ "titre": "AudioStack and Teads Bring Audio Personalisation to CTV, Featured in Teads' Connected Consumer Blueprint",
+ "resume": "AudioStack et Teads associent leurs solutions pour apporter la personnalisation audio à la télévision connectée ; l’initiative figure dans le Connected Consumer Blueprint de Teads.",
+ "url": "https://www.exchangewire.com/blog/2026/12/03/audiostack-and-teads-bring-audio-personalisation-to-ctv-featured-in-teads-connected-consumer-blueprint",
+ "source": "ExchangeWire",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech",
+  "sous_theme": "Personnalisation audio sur CTV",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-03T18:23:00.000Z",
+ "titre": "Destination XL joins Meta's Muse as shoppers shift to AI",
+ "resume": "Le détaillant américain Destination XL rejoint Muse, de Meta, dans un contexte où les consommateurs se tournent vers l’intelligence artificielle pour leurs achats.",
+ "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Distribution spécialisée",
+  "sous_theme": "IA et parcours d’achat",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-04T05:03:09.000Z",
+ "titre": "Stagwell Buys Future's B2B Biz; AI Brings New Challenges To Attribution",
+ "resume": "Stagwell acquiert l’activité B2B de Future ; l’article évoque également les nouveaux défis que l’intelligence artificielle pose à la mesure de l’attribution marketing.",
+ "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026",
+ "source": "AdExchanger",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité et analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Publicité et marketing numérique",
+  "sous_theme": "Acquisition B2B et attribution par l’IA",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-04T05:00:00.000Z",
+ "titre": "Modern Retail+ Research: A-Frame Brands, Ritual and other brands prioritize new customer acquisition this holiday season",
+ "resume": "Une étude de Modern Retail indique que A-Frame Brands, Ritual et d’autres marques font de l’acquisition de nouveaux clients une priorité pendant la période des fêtes.",
+ "url": "https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Étude",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Acquisition client saisonnière",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-02T22:45:00.000Z",
