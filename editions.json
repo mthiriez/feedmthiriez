@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 4 décembre 2026",
+  "day": "Édition du 5 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-04T05:12:09.834Z",
-  "version": 38
+  "updated": "2026-12-05T05:11:57.489Z",
+  "version": 39
  },
  "items": [
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-05T00:42:11.000Z",
+ "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+ "resume": "Nvidia reconnaît des faiblesses importantes de ses contrôles internes ; Jensen Huang doit être entendu à huis clos le 10 décembre, tandis que Donald Trump le soutient.",
+ "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 5,
+  "secteur": "Technologies — semi-conducteurs",
+  "sous_theme": "Contrôle interne et audition parlementaire",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-04T23:32:35.000Z",
+ "titre": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+ "resume": "Chamberlain Group, fabricant de LiftMaster, MyQ et Chamberlain, modifie ses conditions le 6 janvier 2027 ; celles-ci pourraient lui donner une licence permanente sur les données et permettre l’entraînement de l’IA.",
+ "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+ "source": "The Verge",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 4,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Maison connectée / objets connectés",
+  "sous_theme": "Données personnelles et entraînement de l’IA",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-04T22:02:48.000Z",
+ "titre": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
+ "resume": "L’article interroge les limites juridiques de l’usage de l’intelligence artificielle par les agences immobilières pour valoriser les biens, dans un contexte de flou juridique.",
+ "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Immobilier",
+  "sous_theme": "Usage de l’IA dans la valorisation immobilière",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-04T18:18:02.000Z",
+ "titre": "« Je n’ai pas envie que Renault soit complètement à l’ouest dans cinq ans » : le patron du constructeur, François Provost, défend une stratégie pragmatique de l’IA",
+ "resume": "François Provost, patron de Renault, défend une stratégie pragmatique de l’intelligence artificielle et dit vouloir éviter que le constructeur soit « complètement à l’ouest » dans cinq ans.",
+ "url": "https://www.usine-digitale.fr/automobile/renault-nissan/je-nai-pas-envie-que-renault-soit-completement-a-louest-dans-cinq-ans-le-patron-du-constructeur-defend-une-strategie-pragmatique-de-lia.KYGXDZBJ3JBLJEFZXOGO42WW2Y.html",
+ "source": "L'Usine Digitale",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Interview",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Automobile",
+  "sous_theme": "Stratégie d’intelligence artificielle",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-04T17:30:49.000Z",
+ "titre": "Blis secures exclusive Vodafone partnership, taking exclusive UK telco reach to 52.8 million connections",
+ "resume": "Blis obtient un accès exclusif aux données anonymisées d’usage des applications Vodafone ; ses partenariats télécoms couvrent des réseaux atteignant 99 % de la population britannique.",
+ "url": "https://www.exchangewire.com/blog/2026/12/04/blis-secures-exclusive-vodafone-partnership-taking-exclusive-uk-telco-reach-to-52-8-million-connections",
+ "source": "ExchangeWire",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 4,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Adtech / publicité numérique",
+  "sous_theme": "Partenariats télécoms et données d’audience",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-04T17:22:00.000Z",
+ "titre": "Ulta inks multiyear partnership with NFL",
+ "resume": "Ulta annonce un partenariat pluriannuel avec la NFL, couvrant produits, contenus et expériences, alors que l’enseigne de beauté relève ses prévisions annuelles.",
+ "url": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail — beauté",
+  "sous_theme": "Partenariat sportif et marketing",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-04T17:18:11.000Z",
+ "titre": "Content to Commerce : Coopérative U transforme 50 ans de culture populaire en trafic magasin avec TF1 et NRJ",
+ "resume": "Pour ses 50 ans en 2025, Coopérative U associe TF1 et NRJ à une opération visant à faire de l’anniversaire un rendez-vous festif, fédérateur et générateur de trafic en magasin.",
+ "url": "https://viuz.com/2026/12/04/content-to-commerce-cooperative-u-transforme-50-ans-de-culture-populaire-en-trafic-magasin-avec-tf1-et-nrj/?utm_source=rss&utm_medium=rss&utm_campaign=content-to-commerce-cooperative-u-transforme-50-ans-de-culture-populaire-en-trafic-magasin-avec-tf1-et-nrj",
+ "source": "Viuz",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Lancement",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Grande distribution alimentaire",
+  "sous_theme": "Marketing anniversaire et trafic magasin",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-04T17:18:00.000Z",
+ "titre": "Will 2027 be Torrid’s year?",
+ "resume": "Après un troisième trimestre décevant, Torrid met en avant des améliorations pour défendre sa stratégie et prévoit de renouer avec la croissance l’an prochain.",
+ "url": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail — habillement",
+  "sous_theme": "Perspectives de croissance",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Adtech",
  "iso": "2026-12-03T22:30:00.000Z",
