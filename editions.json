@@ -1,11 +1,87 @@
 {
  "meta": {
-  "day": "Édition du 5 décembre 2026",
+  "day": "Édition du 6 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-05T05:11:57.489Z",
-  "version": 39
+  "updated": "2026-12-06T05:11:11.013Z",
+  "version": 40
  },
  "items": [
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-05T18:51:03.000Z",
+ "titre": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+ "resume": "YouTube modifie ses règles de rémunération et exclura des paiements d’abonnement les morceaux entièrement générés par l’intelligence artificielle, selon TechCrunch.",
+ "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+ "source": "TechCrunch",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Plateformes vidéo et musique",
+  "sous_theme": "Monétisation des contenus générés par IA",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-05T17:10:42.000Z",
+ "titre": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+ "resume": "La grève des marins remorqueurs est reconduite dans les principaux ports français. Des navires commerciaux restent bloqués, perturbant les flux logistiques.",
+ "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Brève",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 5,
+  "secteur": "Transport et logistique",
+  "sous_theme": "Grève portuaire et flux logistiques",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-05T19:56:36.000Z",
+ "titre": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
+ "resume": "Intermarché lance une nouvelle campagne publicitaire de Noël, intitulée « Le Mal-Aimé 2 », marquant le retour du loup, personnage déjà associé à l’enseigne.",
+ "url": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Lancement",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Grande distribution et publicité",
+  "sous_theme": "Campagne publicitaire de Noël",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-06T05:00:01.000Z",
+ "titre": "Discovery Loop lève 1,2 milliard de dollars pour décupler le rythme des découvertes scientifiques grâce à l’intelligence artificielle",
+ "resume": "La société Discovery Loop annonce une levée de 1,2 milliard de dollars afin d’accélérer la recherche et les découvertes scientifiques à l’aide de l’intelligence artificielle.",
+ "url": "https://www.usine-digitale.fr/intelligence-artificielle/ia-generative/discovery-loop-leve-12-milliard-de-dollars-pour-decupler-le-rythme-des-decouvertes-scientifiques-grace-a-lintelligence-artificielle.VB5WX3GWRFGRFH3ZWN4FPF4F7A.html",
+ "source": "L'Usine Digitale",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Intelligence artificielle et recherche scientifique",
+  "sous_theme": "Levée de fonds pour l’IA scientifique",
+  "utilite": 1
+ }
+},
 {
  "rubrique": "Régulation",
  "iso": "2026-12-05T00:42:11.000Z",
