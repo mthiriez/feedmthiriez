@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 6 décembre 2026",
+  "day": "Édition du 7 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-06T05:11:11.013Z",
-  "version": 40
+  "updated": "2026-12-07T05:13:36.755Z",
+  "version": 41
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-06T23:01:00.000Z",
+ "titre": "Adrien Masson (Amazon France) : « Sur Twitch, les publicités sont regardées huit fois plus longtemps que sur les réseaux sociaux »",
+ "resume": "Adrien Masson, d’Amazon France, présente les formats publicitaires de Twitch et affirme qu’ils sont regardés huit fois plus longtemps que ceux des réseaux sociaux.",
+ "url": "https://fr.themedialeader.com/adrien-masson-amazon-france-sur-twitch-les-publicites-sont-regardees-huit-fois-plus-longtemps-que-sur-les-reseaux-sociaux/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Interview",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Publicité sur Twitch",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-07T05:01:00.000Z",
+ "titre": "Media Buying Briefing: Social and search are set to rise in 2027 even as global ad spending cools",
+ "resume": "Les prévisions annoncent un ralentissement des dépenses publicitaires mondiales, mais une progression des investissements en publicité sociale et sur les moteurs de recherche en 2027.",
+ "url": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Prévisions de marché",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Publicité digitale",
+  "sous_theme": "Social et search",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-07T00:01:32.000Z",
+ "titre": "Generative search set to become ‘fastest growing media channel ever’, report finds",
+ "resume": "Un rapport prévoit que la recherche générative deviendra le canal média à la croissance la plus rapide jamais observée, sans préciser ici de calendrier ni de chiffres.",
+ "url": "https://www.marketingweek.com/generative-search-fastest-channel/",
+ "source": "Marketing Week",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Prévision sectorielle",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Recherche générative",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-06T22:30:00.000Z",
+ "titre": "Emergent et Google lancent un agent IA pour les Google Ads des PME",
+ "resume": "Emergent et Google lancent un agent d’intelligence artificielle destiné à piloter les campagnes publicitaires des petites et moyennes entreprises sur Google Ads.",
+ "url": "https://fr.themedialeader.com/emergent-et-google-lancent-un-agent-ia-pour-les-google-ads-des-pme/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Lancement de produit",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Publicité numérique",
+  "sous_theme": "IA pour Google Ads",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-07T00:01:01.000Z",
+ "titre": "WPP Media augmente encore ses prévisions de croissance du marché publicitaire... sauf en France",
+ "resume": "WPP Media relève à nouveau ses prévisions de croissance du marché publicitaire mondial, tandis que la France fait exception à cette révision.",
+ "url": "https://www.journaldunet.com/adtech/1559681-les-investissements-publicitaires-en-hausse-de-11-en-2026-dans-le-monde-selon-wpp-media/",
+ "source": "Journal du Net",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Prévisions de marché",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Publicité",
+  "sous_theme": "Marché publicitaire",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-07T05:01:00.000Z",
+ "titre": "Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO",
+ "resume": "Velocity Media Group veut regrouper de petites plateformes de publicité extérieure numérique et nomme John Partilla directeur général, dans le secteur du DOOH.",
+ "url": "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Stratégie et nomination",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Publicité extérieure numérique",
+  "sous_theme": "Consolidation des plateformes DOOH",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-07T05:00:00.000Z",
+ "titre": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+ "resume": "Le nouveau directeur général de Home Depot, Richard McPhail, fait du marché des clients professionnels, estimé à 700 milliards de dollars, un axe stratégique majeur.",
+ "url": "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Stratégie d'entreprise",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Marché professionnel",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-06T18:00:00.000Z",
+ "titre": "Ces 17 camions-poubelles électriques ont gagné de l’argent juste en se rechargeant",
+ "resume": "Dix-sept camions-poubelles électriques ont généré des revenus en rechargeant leurs batteries aux heures creuses, dans le cadre d’une gestion flexible de la demande électrique.",
+ "url": "https://www.bevolt.com/fr-fr/entreprises/actualites/flotte-d-entreprise/354223-ces-17-camions-poubelles-electriques-ont-gagne-de-largent-juste-en-se-rechargeant/",
+ "source": "Automobile Propre",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Retour d’expérience",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Recharge",
+  "sous_theme": "Flexibilité énergétique",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Contenus",
  "iso": "2026-12-05T18:51:03.000Z",
