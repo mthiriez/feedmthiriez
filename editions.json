@@ -1,11 +1,125 @@
 {
  "meta": {
-  "day": "Édition du 7 décembre 2026",
+  "day": "Édition du 8 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-07T05:13:36.755Z",
-  "version": 41
+  "updated": "2026-12-08T05:11:52.123Z",
+  "version": 42
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-07T22:55:00.000Z",
+ "titre": "Cityz Media propose ses malls à 1 euro le CPM pour Noël",
+ "resume": "Cityz Media lance une offre de Noël à 1 euro net le CPM contacts sur son réseau DOOH de 119 centres commerciaux, pour toute commande passée en décembre.",
+ "url": "https://fr.themedialeader.com/cityz-media-propose-ses-malls-a-1-euro-le-cpm-pour-noel",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "lancement",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "publicité extérieure",
+  "sous_theme": "DOOH centres commerciaux",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-07T22:40:00.000Z",
+ "titre": "WPP Media prévoit un marché pub français en hausse de 5,3% en 2027",
+ "resume": "Le rapport This Year, Next Year de WPP Media prévoit une hausse de 5,3 % du marché publicitaire français en 2027, à 32,9 milliards d’euros, portée par le social.",
+ "url": "https://fr.themedialeader.com/wpp-media-prevoit-un-marche-pub-francais-en-hausse-de-53-en-2027",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "étude",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Publicité et médias",
+  "sous_theme": "Prévisions publicitaires",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-07T19:35:06.000Z",
+ "titre": "Auchan veut régénérer le modèle de ses hypers",
+ "resume": "À Bordeaux-Bouliac, Auchan teste Brain, une plateforme numérique pour fluidifier les opérations en magasin et permettre aux salariés de consacrer plus de temps aux clients.",
+ "url": "https://www.larevuedudigital.com/auchan-veut-regenerer-le-modele-de-ses-hypers",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "expérimentation",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "commerce et distribution",
+  "sous_theme": "digitalisation des opérations",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-07T18:40:00.000Z",
+ "titre": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+ "resume": "Une saison automnale lente a laissé des stocks excédentaires ; de fortes remises ont soutenu les dépenses d’habillement pendant le Black Friday et le Cyber Monday.",
+ "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse de marché",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "commerce de détail – habillement",
+  "sous_theme": "Promotions de fin d’année",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-07T17:28:55.000Z",
+ "titre": "Trader Joe’s celebrates healthy line of openings",
+ "resume": "L’article indique que Trader Joe’s ouvre cinq magasins au cours du mois de novembre, poursuivant ainsi l’élargissement de son réseau de points de vente.",
+ "url": "https://www.supermarketnews.com/new-stores/trader-joe-s-celebrates-healthy-line-of-openings",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Expansion du réseau",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Commerce alimentaire",
+  "sous_theme": "Ouvertures de magasins",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-07T17:22:04.000Z",
+ "titre": "L’IA chez Danone, depuis la création des produits jusqu’au commerce agentique",
+ "resume": "Danone identifie l’IA comme un levier d’optimisation de la production et de la Supply Chain, et comme un défi lorsque les consommateurs délèguent leurs achats à des agents.",
+ "url": "https://www.larevuedudigital.com/lia-chez-danone-depuis-la-creation-des-produits-jusquau-commerce-agentique",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "interview",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "agroalimentaire",
+  "sous_theme": "IA et commerce agentique",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-06T23:01:00.000Z",
