@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 8 décembre 2026",
+  "day": "Édition du 9 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-08T05:11:52.123Z",
-  "version": 42
+  "updated": "2026-12-09T05:12:17.688Z",
+  "version": 43
  },
  "items": [
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-09T05:03:19.000Z",
+ "titre": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
+ "resume": "La revue quotidienne d’AdExchanger couvre les projets de Google pour renouveler les annonces de recherche et le retard d’Amazon dans la course à l’achat par intelligence artificielle.",
+ "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026",
+ "source": "AdExchanger",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Achat par IA",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-08T22:54:00.000Z",
+ "titre": "Créateurs : 36% de l’attention précède l’apparition de la marque",
+ "resume": "Une étude indique que 36 % de l’attention portée à un contenu de créateur intervient avant l’apparition de la marque, sans préciser ici les modalités de mesure.",
+ "url": "https://fr.themedialeader.com/createurs-36-de-lattention-precede-lapparition-de-la-marque",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "etude",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech",
+  "sous_theme": "Publicité d’influence",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-08T21:38:00.000Z",
+ "titre": "Lululemon plots footwear exit as revenue plummets 9%",
+ "resume": "Lululemon annonce son retrait du segment de la chaussure alors que son chiffre d’affaires recule de 9 %, selon l’extrait de Retail Dive.",
+ "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualite",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Retail",
+  "sous_theme": "Stratégie produit",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-08T17:15:00.000Z",
+ "titre": "UNFI believes it is on the cusp of returning to growth",
+ "resume": "Le grossiste alimentaire UNFI présente ses résultats du premier trimestre 2027 et estime être sur le point de renouer avec la croissance, sans davantage de détails dans l’extrait.",
+ "url": "https://www.grocerydive.com/news/unfi-earnings-first-quarter-2027-grocery-wholesale-retail/876658",
+ "source": "Grocery Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Distribution alimentaire",
+  "sous_theme": "Résultats financiers",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-09T05:01:00.000Z",
+ "titre": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
+ "resume": "Butler/Till prévoit de confier 20 % de ses achats médias à des agents d’intelligence artificielle en 2027, tout en maintenant une supervision humaine.",
+ "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Agents IA",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-08T23:02:53.000Z",
+ "titre": "MediaReach : à Londres, Médiamétrie et Canal+ racontent la « tuyauterie » et les accords de la mesure cross-média",
+ "resume": "À Londres, Médiamétrie et Canal+ présentent MediaReach et expliquent la « tuyauterie » ainsi que les accords techniques entre les deux acteurs pour la mesure cross-média.",
+ "url": "https://fr.themedialeader.com/mediareach-a-londres-mediametrie-et-canal-racontent-la-tuyauterie-et-les-accords-de-la-mesure-cross-media",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualite",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Mesure cross-média",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-08T21:15:18.000Z",
+ "titre": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
+ "resume": "Magnite rachète Yospace pour améliorer la diffusion de publicités programmatiques dans le sport en direct, notamment grâce à l’insertion dynamique des annonces.",
+ "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports",
+ "source": "AdExchanger",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Publicité vidéo",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-08T17:54:19.000Z",
+ "titre": "Amazon aims to deliver the perfect banana",
+ "resume": "Amazon ajuste sa chaîne d’approvisionnement et sa logistique dédiées aux bananes afin de mieux contrôler leur maturité et de livrer aux clients un fruit à point.",
+ "url": "https://www.supermarketnews.com/grocery-technology/amazon-aims-to-deliver-the-perfect-banana",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualite",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Distribution alimentaire",
+  "sous_theme": "Logistique fruits frais",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-07T22:55:00.000Z",
