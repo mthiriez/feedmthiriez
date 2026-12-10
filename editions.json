@@ -1,11 +1,144 @@
 {
  "meta": {
-  "day": "Édition du 9 décembre 2026",
+  "day": "Édition du 10 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-09T05:12:17.688Z",
-  "version": 43
+  "updated": "2026-12-10T05:20:00.000Z",
+  "version": 44
  },
  "items": [
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-09T22:39:00.000Z",
+ "titre": "Teads intègre les études de brand lift de Cint à Teads Ad Manager",
+ "resume": "Teads intègre les études de brand lift de Cint à Teads Ad Manager pour suivre chaque jour l’impact des campagnes sur le web et en CTV, et les optimiser.",
+ "url": "https://fr.themedialeader.com/teads-integre-les-etudes-de-brand-lift-de-cint-a-teads-ad-manager",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "média",
+  "sous_theme": "mesure brand lift",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-09T22:59:00.000Z",
+ "titre": "La télévision, toujours championne de la mémorisation publicitaire, selon Omnicom Media",
+ "resume": "Omnicom Media a présenté un protocole expérimental visant à intégrer la capacité de mémorisation des principaux leviers vidéo comme nouvel indicateur de média planning.",
+ "url": "https://fr.themedialeader.com/la-television-toujours-championne-de-la-memorisation-publicitaire-selon-lomnicom",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "médias",
+  "sous_theme": "Mesure publicitaire",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-09T18:24:55.000Z",
+ "titre": "What agencies should look for when buying AVOD streaming",
+ "resume": "Cierra Prince, de Tubi, rapporte que les annonceurs demandent l’impact commercial réel des budgets streaming, tandis que les rapports des DSP et éditeurs divergent.",
+ "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Publicité",
+  "sous_theme": "Mesure AVOD",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-10T05:01:00.000Z",
+ "titre": "Media Briefing: Publishers made more affiliate revenue from less Black Friday traffic",
+ "resume": "Pendant le Black Friday et le Cyber Monday, les éditeurs ont accru leurs revenus d’affiliation grâce à une hausse des taux de conversion, malgré une baisse du trafic.",
+ "url": "https://digiday.com/media/media-briefing-publishers-made-more-affiliate-revenue-from-less-black-friday-traffic",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Médias",
+  "sous_theme": "Commerce affilié",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-09T19:40:00.000Z",
+ "titre": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
+ "resume": "Chez Lowe’s, les fonctions supervisées par la directrice marketing Jen Wilson participent à une démarche visant à réunir fidélité, retail media et autres leviers pour soutenir la croissance.",
+ "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848",
+ "source": "Marketing Dive",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Retail",
+  "sous_theme": "Fidélité et retail media",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-10T05:00:00.000Z",
+ "titre": "Poshmark, Thredup, Fashionphile ramp up holiday promotions as shoppers turn to resale",
+ "resume": "Poshmark, ThredUp et Fashionphile intensifient leurs promotions, ventes en direct et pop-ups pendant les fêtes afin de faire du reconditionné une option de cadeau.",
+ "url": "https://www.modernretail.co/marketing/poshmark-thredup-fashionphile-promotions-holiday-shoppers-resale",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "retail",
+  "sous_theme": "seconde main",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-09T21:01:28.000Z",
+ "titre": "La Maison Chanel navigue entre atouts et inconvénients de l’IA générative",
+ "resume": "Sans véritable site de e-commerce, Chanel ne peut négliger sa présence en ligne. La maison intègre peu à peu l’IA à ses processus, mais refuse qu’elle s’interpose dans la relation client.",
+ "url": "https://www.larevuedudigital.com/la-maison-chanel-navigue-entre-atouts-et-inconvenients-de-lia-generative",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "luxe",
+  "sous_theme": "IA et relation client",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Adtech",
  "iso": "2026-12-09T05:03:19.000Z",
