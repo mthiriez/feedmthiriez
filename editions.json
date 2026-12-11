@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 10 décembre 2026",
+  "day": "Édition du 11 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-10T05:20:00.000Z",
-  "version": 44
+  "updated": "2026-12-11T05:13:37.863Z",
+  "version": 45
  },
  "items": [
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-11T05:01:00.000Z",
+ "titre": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+ "resume": "Le directeur technique de WPP juge l’achat programmatique agentique devenu un problème commercial et non technique, et oriente l’agent d’achat du groupe vers l’inventaire plutôt que l’enchère.",
+ "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech / publicité numérique",
+  "sous_theme": "Achat agentique",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-11T05:01:00.000Z",
+ "titre": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+ "resume": "Alors que marques et agences reprennent la main sur le programmatique face aux intermédiaires ad tech, elles confient dans le même temps davantage de tâches à des agents d’IA.",
+ "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Publicité numérique et adtech",
+  "sous_theme": "IA et programmatique",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-10T22:39:00.000Z",
+ "titre": "ideactif lance Event Planning pour noter les événements",
+ "resume": "ideactif lance Event Planning, un outil propriétaire qui attribue à chaque événement grand public un score de performance calculé pour une marque donnée.",
+ "url": "https://fr.themedialeader.com/ideactif-lance-event-planning-pour-noter-les-evenements",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "produit",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Événementiel / communication",
+  "sous_theme": "notation des événements",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-10T22:30:00.000Z",
+ "titre": "La CTV a attiré 687 millions d’euros en 2025 selon darwill",
+ "resume": "Une étude de darwill chiffre le marché français de la CTV à 687 millions d’euros en 2025, avec YouTube au cœur des plans médias face aux éditeurs premium.",
+ "url": "https://fr.themedialeader.com/la-ctv-a-attire-687-millions-deuros-en-2025-selon-darwill",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Publicité et adtech",
+  "sous_theme": "Investissements CTV",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-10T20:24:28.000Z",
+ "titre": "Lowe's Market to expand produce tech to more stores",
+ "resume": "Lowe’s Market étend la technologie de gestion des produits frais d’EmpowerFresh à de nouveaux magasins, après un premier déploiement dans 68 points de vente.",
+ "url": "https://www.supermarketnews.com/grocery-technology/lowe-s-market-to-expand-produce-tech-to-more-stores",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Distribution alimentaire",
+  "sous_theme": "Technologie produits frais",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-10T19:34:05.000Z",
+ "titre": "Dollar General will test paid delivery subscription service",
+ "resume": "Dollar General va tester au quatrième trimestre un abonnement payant à la livraison, la demande pour ce service continuant de progresser.",
+ "url": "https://www.supermarketnews.com/grocery-operations/dollar-general-will-test-paid-delivery-subscription-service",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Livraison par abonnement",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-10T18:13:00.000Z",
+ "titre": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+ "resume": "Les créateurs ont généré 1 milliard de dollars de ventes sur TikTok Shop pendant la campagne du Black Friday, portée par l’arrivée de marques et de distributeurs comme Sephora, Birkenstock et Stanley 1913.",
+ "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953",
+ "source": "Marketing Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce numérique",
+  "sous_theme": "Commerce social",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-10T17:29:00.000Z",
+ "titre": "Lowe’s to sell appliances on Walmart’s marketplace",
+ "resume": "Lowe’s met en vente ses appareils électroménagers sur la marketplace de Walmart, dans le cadre d’une offre de « fulfillment as a service » que le distributeur présente comme une source de revenus additionnelle.",
+ "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "Marketplace et électroménager",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Mesure",
  "iso": "2026-12-09T22:39:00.000Z",
