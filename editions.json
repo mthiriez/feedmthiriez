@@ -1,11 +1,49 @@
 {
  "meta": {
-  "day": "Édition du 12 décembre 2026",
+  "day": "Édition du 13 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-12T05:11:53.459Z",
-  "version": 46
+  "updated": "2026-12-13T05:20:00.000Z",
+  "version": 47
  },
  "items": [
+{
+ "rubrique": "IA",
+ "iso": "2026-12-12T20:48:34.000Z",
+ "titre": "Présence dans les assistants IA pour LVMH : la désirabilité doit primer sur le volume",
+ "resume": "La progression des IA conversationnelles en début de parcours d’achat incite les marques, notamment les maisons de luxe soucieuses de leur image, à se positionner sur les LLM.",
+ "url": "https://www.larevuedudigital.com/presence-dans-les-assistants-ia-pour-lvmh-la-desirabilite-doit-primer-sur-le-volume/",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "luxe",
+  "sous_theme": "visibilité sur LLM",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-12T19:05:36.000Z",
+ "titre": "L’Oréal Luxe veut mesurer chaque interaction publicitaire en magasin",
+ "resume": "L’Oréal investit dans la mesure des ventes incrémentales liées au retail media pour personnaliser l’expérience en magasin, où se réalise 60 % de l’activité de sa division prestige.",
+ "url": "https://www.larevuedudigital.com/loreal-luxe-veut-mesurer-chaque-interaction-publicitaire-en-magasin/",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "retail media",
+  "sous_theme": "mesure incrémentalité",
+  "utilite": 4
+ }
+},
 {
  "rubrique": "IA",
  "iso": "2026-12-11T23:01:13.000Z",
