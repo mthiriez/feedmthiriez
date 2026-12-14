@@ -1,11 +1,125 @@
 {
  "meta": {
-  "day": "Édition du 13 décembre 2026",
+  "day": "Édition du 14 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-13T05:20:00.000Z",
-  "version": 47
+  "updated": "2026-12-14T05:25:00.000Z",
+  "version": 48
  },
  "items": [
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-14T05:01:00.000Z",
+ "titre": "Media Buying Briefing: Q4 ad activity is ending on a soft note, which doesn’t bode well for 2027",
+ "resume": "Le streaming est particulièrement faible et cherche à écouler ses espaces publicitaires invendus ; les clients retiennent leurs budgets jusqu’au dernier moment, tandis que social et commerce progressent.",
+ "url": "https://digiday.com/media-buying/media-buying-briefing-q4-ad-activity-is-ending-on-a-soft-note-which-doesnt-bode-well-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Publicité digitale",
+  "sous_theme": "Budgets publicitaires Q4",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-14T05:01:00.000Z",
+ "titre": "AI is giving in-house marketing teams a bigger role – and agency fees are paying the price",
+ "resume": "La baisse des coûts de l’IA aide les directeurs marketing à réduire les forfaits d’agence et à réaffecter ces budgets aux achats médias et aux recrutements internes spécialisés.",
+ "url": "https://digiday.com/marketing/ai-is-giving-in-house-marketing-teams-a-bigger-role-and-agency-fees-are-paying-the-price/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Marketing",
+  "sous_theme": "Internalisation marketing par l’IA",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-14T05:00:18.000Z",
+ "titre": "Comment le BHV s’est retrouvé au bord de la liquidation judiciaire",
+ "resume": "Le tribunal des activités économiques de Paris décidera vendredi 18 décembre, après audience, si la direction actuelle peut poursuivre l’activité du BHV ; deux dossiers de reprise tiennent la corde.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/14/comment-le-bhv-s-est-retrouve-au-bord-de-la-liquidation-judiciaire_6821512_3234.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce",
+  "sous_theme": "Reprise du BHV",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-14T05:00:00.000Z",
+ "titre": "The $300 blankets taking over your feed",
+ "resume": "Rare Beauty a soutenu vendredi Lola Blankets avec une collaboration en édition limitée. Ses couvertures à 300 dollars, comme les gobelets Stanley, sont devenues des symboles de statut.",
+ "url": "https://www.modernretail.co/marketing/the-300-blankets-taking-over-your-feed/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Marketing",
+  "sous_theme": "Positionnement premium",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-13T23:07:00.000Z",
+ "titre": "ChatGPT Ads : le guide pour lancer vos premières campagnes avec Criteo",
+ "resume": "L’article propose un guide pour lancer des campagnes ChatGPT Ads avec Criteo, dans un contexte où les consommateurs utilisent l’IA conversationnelle pour découvrir, comparer et éclairer leurs décisions d’achat.",
+ "url": "https://fr.themedialeader.com/chatgpt-ads-le-guide-pour-lancer-vos-premieres-campagnes-avec-criteo",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Publicité",
+  "sous_theme": "ChatGPT Ads",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-13T23:01:00.000Z",
+ "titre": "Christian Bombrun (Webedia-Elephant) dénonce « le pillage du marché publicitaire » par les géants américains",
+ "resume": "Dans une interview, Christian Bombrun, PDG de Webedia-Elephant, évoque le modèle publicitaire des éditeurs, les audiences captées par les LLM et plateformes américaines, et ses priorités pour 2027.",
+ "url": "https://fr.themedialeader.com/christian-bombrun-webedia-elephant-denonce-le-pillage-du-marche-publicitaire-par-les-geants-americains",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "interview",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Publicité",
+  "sous_theme": "Marché publicitaire",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "IA",
  "iso": "2026-12-12T20:48:34.000Z",
