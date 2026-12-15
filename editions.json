@@ -2,10 +2,143 @@
  "meta": {
   "day": "Édition du 14 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-14T05:25:00.000Z",
-  "version": 48
+  "updated": "2026-12-15T05:13:08.504Z",
+  "version": 49
  },
  "items": [
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-15T05:01:00.000Z",
+ "titre": "Ad Tech Briefing: Ad tech consolidation in 2027 is shaping up to be a buyer’s market",
+ "resume": "Les rachats de Yospace par Magnite et de Tealium par Zeta Global indiquent les actifs recherchés ; la pression sur les marges et l’IA accélèrent la consolidation attendue en 2027.",
+ "url": "https://digiday.com/media/ad-tech-briefing-ad-tech-consolidation-in-2027-is-shaping-up-to-be-a-buyers-market/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Technologies publicitaires",
+  "sous_theme": "Consolidation des acteurs adtech",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-14T23:01:00.000Z",
+ "titre": "Argos rachète Kantar Media à Fifty5Blue",
+ "resume": "Le fonds Argos a finalisé le rachat de Kantar Media Intelligence à Fifty5Blue. Opérée en France sous la marque Kantar Media, l’activité a réalisé 35 millions d’euros de chiffre d’affaires.",
+ "url": "https://fr.themedialeader.com/argos-rachete-kantar-media-a-fifty5blue/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "mesure publicitaire",
+  "sous_theme": "acquisition de mesure d’audience",
+  "utilite": 1
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-14T22:36:00.000Z",
+ "titre": "17 % des consommateurs consultent une IA avant d’acheter, selon DV",
+ "resume": "Une étude de DV menée dans 25 pays indique que 17 % des consommateurs consultent désormais une IA conversationnelle pour se renseigner sur un produit avant son achat.",
+ "url": "https://fr.themedialeader.com/17-des-consommateurs-consultent-une-ia-avant-dacheter-selon-dv/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "étude",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "commerce et publicité",
+  "sous_theme": "recherche produit par IA",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-14T19:41:50.000Z",
+ "titre": "One label is about to change how you shop online",
+ "resume": "Malgré les lois censées les limiter, des places de marché en ligne vendent des gadgets interdits, piratables, trompeurs ou portant atteinte au droit d’auteur ; la FCC prend des mesures susceptibles d’en modifier la visibilité.",
+ "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+ "source": "The Verge",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Commerce en ligne",
+  "sous_theme": "Conformité des produits des marketplaces",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-14T19:09:14.000Z",
+ "titre": "5 things top news: Will grocery prices increase into 2027?",
+ "resume": "L’article examine la possibilité d’une hausse des prix alimentaires jusqu’en 2027 : les données soutiennent cette hypothèse, tandis que Kroger anticipe aussi une aggravation de l’inflation.",
+ "url": "https://www.supermarketnews.com/grocery-trends-data/5-things-top-news-will-grocery-prices-increase-into-2027-",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Grande distribution alimentaire",
+  "sous_theme": "Inflation et prix alimentaires",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-14T18:22:41.000Z",
+ "titre": "The case for independent buying as more ad platforms control media and measurement",
+ "resume": "Luca Filardo, directeur des revenus d’Adlook, défend l’achat indépendant ; la décision antitrust de septembre 2026 ordonne à Google de limiter le traitement préférentiel dans ses outils publicitaires et d’améliorer l’interopérabilité.",
+ "url": "https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "tribune",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Achat média et mesure indépendants",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-14T17:15:00.000Z",
+ "titre": "Depop CEO is out",
+ "resume": "Peter Semple quitte Depop après environ huit ans au sein de la marketplace britannique de revente, dont il était récemment PDG. En juillet, eBay l’a rachetée à Etsy pour 1,4 milliard de dollars.",
+ "url": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205/",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Commerce de seconde main",
+  "sous_theme": "Gouvernance d’une marketplace de revente",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Adtech",
  "iso": "2026-12-14T05:01:00.000Z",
