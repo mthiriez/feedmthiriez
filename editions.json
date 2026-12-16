@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 15 décembre 2026",
+  "day": "Édition du 16 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-15T05:13:08.504Z",
-  "version": 49
+  "updated": "2026-12-16T05:12:33.453Z",
+  "version": 50
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Le distributeur Metro défriche le Retail Media dans le « B to B »",
+ "resume": "Metro veut vendre à ses fournisseurs des espaces publicitaires, en soulignant que les modèles de revenus du commerce grand public ne s’appliquent pas nécessairement au marché professionnel.",
+ "url": "https://www.larevuedudigital.com/le-distributeur-metro-defriche-le-retail-media-dans-le-b-to-b",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Médias distributeurs",
+  "sous_theme": "Monétisation des espaces publicitaires auprès des fournisseurs professionnels",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Drive-to-store : l’omnicanal est d’abord une affaire d’ingénierie",
+ "resume": "Pour Quentin Riesi, réunir TV connectée, affichage extérieur numérique, audio et mobile ne suffit pas : il faut rapprocher les identités, séquencer les contacts et mesurer les visites incrémentales.",
+ "url": "https://fr.themedialeader.com/drive-to-store-lomnicanal-est-dabord-une-affaire-dingenierie",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "tribune",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Publicité omnicanale",
+  "sous_theme": "Orchestration cross-canal, identité et mesure des visites incrémentales",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Costco’s adds 4.3M households, 78M shopping trips",
+ "resume": "L’article rapporte 4,3 millions de foyers supplémentaires et 78 millions de visites d’achat chez Costco ; viande fraîche et boissons ont représenté un tiers de la hausse annuelle des dépenses.",
+ "url": "https://www.supermarketnews.com/grocery-trends-data/costco-s-adds-4-3m-households-78m-shopping-trips",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Distribution alimentaire",
+  "sous_theme": "Acquisition de foyers, fréquentation et croissance des dépenses",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Colruyt continues to lose market share; a challenging second half of the year is expected",
+ "resume": "Le groupe affiche +0,5 % de chiffre d’affaires et +15,5 % de résultat opérationnel ; son enseigne phare perd ventes et parts de marché, et un second semestre difficile est attendu.",
+ "url": "https://www.retaildetail.eu/news/food/colruyt-continues-to-lose-market-share-a-challenging-second-half-of-the-year-is-expected",
+ "source": "Retail Detail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Grande distribution",
+  "sous_theme": "Résultats du groupe et érosion de l’enseigne Colruyt Laagste Prijzen",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Les Mousquetaires choisissent Altavia pour les supports imprimés et la publicité en magasin de six enseignes",
+ "resume": "Le Groupement Mousquetaires confie à Altavia ses supports imprimés et publicités en magasin pour six enseignes, dans l’alimentaire, le bricolage et l’automobile ; Intermarché Belgique est également concerné.",
+ "url": "https://www.larevuedudigital.com/les-mousquetaires-choisissent-altavia-pour-les-supports-imprimes-et-la-publicite-en-magasin-de-six-enseignes",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Communication commerciale",
+  "sous_theme": "Externalisation de la production des supports imprimés et en magasin",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients",
+ "resume": "iProspect anticipe que les places de marché privées représenteront 70 % des dépenses programmatiques de certains clients et compte renforcer la décision côté vendeur l’an prochain.",
+ "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 2,
+  "secteur": "Achat programmatique",
+  "sous_theme": "Poids des places de marché privées et décision côté offre",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Meta sanctionné à hauteur de 275 millions d’euros en France",
+ "resume": "L’Autorité de la concurrence française a infligé à Meta une amende de 275 millions d’euros, estimant que l’entreprise a abusé de sa position dominante à l’égard des vérificateurs publicitaires.",
+ "url": "https://fr.themedialeader.com/meta-sanctionne-a-hauteur-de-275-millions-deuros-en-france",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Régulation numérique",
+  "sous_theme": "Sanction pour abus de position dominante envers les vérificateurs publicitaires",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-16T05:12:33.453Z",
+ "titre": "Aux Etats-Unis, le crépuscule des « malls », ou la fin d’un modèle de consommation",
+ "resume": "Aux États-Unis, des dizaines de centres commerciaux ferment, sont démolis, transformés ou abandonnés ; quelques établissements résistent en développant une offre de loisirs et d’expériences.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/16/aux-etats-unis-le-crepuscule-des-malls-ou-la-fin-d-un-modele-de-consommation_6822143_3234.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 3,
+  "qualite_source": 3,
+  "secteur": "Immobilier commercial",
+  "sous_theme": "Fermetures et reconversion des centres commerciaux américains",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Adtech",
  "iso": "2026-12-15T05:01:00.000Z",
