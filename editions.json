@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 16 décembre 2026",
+  "day": "Édition du 17 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-16T05:12:33.453Z",
-  "version": 50
+  "updated": "2026-12-17T06:30:50.965Z",
+  "version": 51
  },
  "items": [
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "\"Avec Criteo, AppLovin veut convaincre les e-commerçants et les marques\"",
+ "resume": "L’acquisition de Criteo par AppLovin pourrait diversifier ses activités et tenir ses promesses, selon Mathieu Azorin, qui la juge réalisée à très bon prix.",
+ "url": "https://www.journaldunet.com/adtech/1560571-avec-criteo-applovin-veut-convaincre-les-e-commercants-et-les-marques/",
+ "source": "Journal du Net",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "acquisition stratégique",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Adtech et e-commerce",
+  "sous_theme": "Diversification d’AppLovin",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "La Redoute prépare son e-commerce à l’ère de l’IA grâce à la Data",
+ "resume": "Face à 100 000 tables de données difficilement exploitables, La Redoute réorganise son approche en partant des besoins métiers pour préparer son e-commerce à l’intelligence artificielle.",
+ "url": "https://www.larevuedudigital.com/la-redoute-prepare-son-e-commerce-a-lere-de-lia-grace-a-la-data/",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "modernisation e-commerce",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce en ligne",
+  "sous_theme": "Exploitation des données",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "Fléchage publicitaire : « Le projet n’est pas du tout abandonné », prévient Jean-Luc Chetrit (Union des marques)",
+ "resume": "Aux MediaDays de Havas, Jean-Luc Chetrit réaffirme son opposition au fléchage, demande une mesure indépendante obligatoire des plateformes et annonce une étude trimestrielle avec l’UDCAM.",
+ "url": "https://fr.themedialeader.com/flechage-publicitaire-le-projet-nest-pas-du-tout-abandonne-previent-jean-luc-chetrit-union-des-marques/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "position sectorielle",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Mesure des plateformes",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "Walmart sued for allegedly not passing on tariff refunds",
+ "resume": "Walmart est poursuivi pour n’avoir prétendument pas répercuté les remboursements de droits de douane ; le distributeur aurait plutôt investi par des modifications de prix.",
+ "url": "https://www.supermarketnews.com/grocery-operations/walmart-sued-for-allegedly-not-passing-on-tariff-refunds",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "contentieux tarifaire",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "grande distribution",
+  "sous_theme": "droits de douane",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "Amazon tests robots in Texas that can assist delivery drivers",
+ "resume": "Amazon teste au Texas des robots destinés à assister les livreurs. Encore en phase précoce de développement, cette technologie pourrait améliorer la sécurité des équipes de livraison.",
+ "url": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "test technologique",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "logistique du commerce",
+  "sous_theme": "robotique de livraison",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "TikTok distingue Carrefour, ibis et SharkNinja dans son High Growth 30",
+ "resume": "TikTok a dévoilé son premier High Growth 30, distinguant 30 marques européennes et israéliennes pour leur croissance sur la plateforme, dont quatre françaises, parmi lesquelles Carrefour, ibis et SharkNinja.",
+ "url": "https://fr.themedialeader.com/tiktok-distingue-carrefour-ibis-et-sharkninja-dans-son-high-growth-30/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "distinction de marques",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Réseaux sociaux",
+  "sous_theme": "Croissance des marques",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "L’hôtelier Sofitel multiplie par cinq l’engagement de ses audiences en utilisant l’influence sur LinkedIn",
+ "resume": "Pour son partenariat avec Air France, Sofitel a choisi une personnalité influente sur LinkedIn : près de 5 millions de vues, 4,7 % d’engagement et une attention 2,5 fois supérieure aux références publicitaires.",
+ "url": "https://www.larevuedudigital.com/lhotelier-sofitel-multiplie-par-cinq-lengagement-de-ses-audiences-en-utilisant-linfluence-sur-linkedin/",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "performance de campagne",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "industrie hôtelière",
+  "sous_theme": "influence LinkedIn",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-17T06:30:50.965Z",
+ "titre": "En Chine, les marques de luxe françaises en perte de vitesse",
+ "resume": "En Chine, les grandes maisons françaises de luxe perdent de leur attrait, tandis que davantage de consommateurs privilégient leurs marques nationales, selon un reportage à Shanghai.",
+ "url": "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "évolution commerciale",
+  "nouveaute": 3,
+  "profondeur": 3,
+  "qualite_source": 3,
+  "secteur": "Luxe français",
+  "sous_theme": "Préférence marques locales",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-16T05:12:33.453Z",
