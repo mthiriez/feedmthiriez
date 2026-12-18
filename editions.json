@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 17 décembre 2026",
+  "day": "Édition du 18 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-17T06:30:50.965Z",
-  "version": 51
+  "updated": "2026-12-18T05:11:57.894Z",
+  "version": 52
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "Criteo et Monoprix ouvrent leur offre retail media aux marques",
+ "resume": "Criteo et Monoprix ouvrent leur offre retail media aux marques : leur dispositif est désormais accessible aux marques et agences sur Monoprix.fr, avec des activations offsite via Commerce Max.",
+ "url": "https://fr.themedialeader.com/criteo-et-monoprix-ouvrent-leur-offre-retail-media-aux-marques/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Ouverture d’offre retail media",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Retail media",
+  "sous_theme": "Activation onsite et offsite",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+ "resume": "« Unpacked: The cart abandonment crisis and how agentic commerce helps solve it » examine comment le commerce agentique peut répondre à l’abandon de panier ; l’extrait fourni ne précise aucun chiffre.",
+ "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse commerce agentique",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce en ligne",
+  "sous_theme": "Abandon de panier",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "EU eases packaging rules for smaller cross-border online retailers",
+ "resume": "EU eases packaging rules for smaller cross-border online retailers : l’Union européenne allège les règles d’emballage des petits vendeurs en ligne actifs à l’international.",
+ "url": "https://ecommercenews.eu/eu-eases-packaging-rules-for-smaller-cross-border-online-retailers/",
+ "source": "Ecommerce News Europe",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Évolution réglementaire",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce en ligne",
+  "sous_theme": "Réglementation des emballages",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "Panzani choisit Re-Mind PHD pour piloter sa stratégie média",
+ "resume": "Panzani choisit Re-Mind PHD pour piloter sa stratégie média. À l’issue d’un appel d’offres réunissant quatre agences, Panzani confie sa stratégie média à cette agence d’Omnicom Media France.",
+ "url": "https://fr.themedialeader.com/panzani-choisit-re-mind-phd-pour-piloter-sa-strategie-media/",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Nomination d’agence",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Médias et publicité",
+  "sous_theme": "Attribution de stratégie média",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
+ "resume": "AppLovin And Criteo Have A Deal, But Can They Make It Happen? AppLovin et Criteo ont annoncé un accord envisagé, qui valoriserait l’entreprise d’adtech fondée en France à environ 1,5 milliard de dollars.",
+ "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+ "source": "AdExchanger",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Projet de rachat",
+  "nouveaute": 4,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Consolidation adtech",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "Wawa now offers EV charging at 1 in 4 stores",
+ "resume": "« Wawa now offers EV charging at 1 in 4 stores » : La chaîne américaine Wawa propose désormais la recharge électrique dans plus de 300 magasins, soit environ un quart de ses points de vente.",
+ "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
+ "source": "Electrek",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Déploiement de recharge",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de proximité",
+  "sous_theme": "Recharge électrique",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+ "resume": "Senator calls on retailers to keep tariff refunds out of executive pay packages — Edward Markey, sénateur du Massachusetts, demande aux détaillants de ne pas affecter les remboursements tarifaires aux rémunérations de leurs dirigeants.",
+ "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Intervention politique commerciale",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Remboursements tarifaires",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-18T05:11:57.894Z",
+ "titre": "Marque oubliée de lessive, casques filaires… La nostalgie est un business lucratif",
+ "resume": "« Marque oubliée de lessive, casques filaires… La nostalgie est un business lucratif » : les magasins ressuscitent des marques oubliées et ressortent des objets anciens pour attirer les clients.",
+ "url": "https://www.franceinfo.fr/economie/marque-oubliee-de-lessive-casques-filaires-la-nostalgie-est-un-business-lucratif_8334165.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Tendance de consommation",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Marketing nostalgique",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Adtech",
  "iso": "2026-12-17T06:30:50.965Z",
