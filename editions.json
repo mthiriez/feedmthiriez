@@ -1,11 +1,144 @@
 {
  "meta": {
-  "day": "Édition du 18 décembre 2026",
+  "day": "Édition du 19 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-18T05:11:57.894Z",
-  "version": 52
+  "updated": "2026-12-19T05:11:47.969Z",
+  "version": 53
  },
  "items": [
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "No. 24: Kroger is ready to take the No. 2 spot in grocery market share",
+ "resume": "L’accord avec Giant Eagle, s’il est approuvé, permettrait à Kroger de dépasser Costco et d’occuper la deuxième place en part de marché dans la distribution alimentaire.",
+ "url": "https://www.supermarketnews.com/grocery-trends-data/kroger-is-ready-to-take-the-no-2-spot-in-grocery-market-share",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Évolution des parts de marché",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Grande distribution",
+  "sous_theme": "Parts de marché alimentaires",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "No. 17: BJ’s Wholesale Club expands store hours",
+ "resume": "BJ’s Wholesale Club étend ses horaires d’ouverture, alignant davantage l’enseigne sur ses concurrents Sam’s Club et Costco, qui avaient élargi les leurs l’an dernier.",
+ "url": "https://www.supermarketnews.com/company-news/bj-s-wholesale-club-expands-store-hours",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Évolution des horaires",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Grande distribution",
+  "sous_theme": "Extension des horaires d’ouverture",
+  "utilite": 1
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "Les plateformes se battent sur le marché de la livraison de produits frais à domicile",
+ "resume": "Amazon se lance vendredi 18 décembre dans la livraison de produits frais en région parisienne ; le chiffre d’affaires de ce secteur a quadruplé en dix ans.",
+ "url": "https://www.franceinfo.fr/economie/les-plateformes-se-battent-sur-le-marche-de-la-livraison-de-produits-frais-a-domicile_8335824.html",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Lancement de service",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce alimentaire",
+  "sous_theme": "Livraison de produits frais",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "BHV en redressement judiciaire : l'offre de reprise de Cédric Meston jugée irrecevable, le délibéré sera rendu le 11 janvier",
+ "resume": "L'offre de reprise du BHV ne remplissait pas toutes les conditions nécessaires ; le grand magasin parisien se dirige donc vers une liquidation judiciaire.",
+ "url": "https://www.franceinfo.fr/economie/commerce/bhv-en-redressement-judiciaire-l-offre-de-reprise-de-cedric-meston-jugee-irrecevable-le-delibere-sera-rendu-le-11-janvier_8335719.html",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Procédure judiciaire",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Reprise et liquidation judiciaire",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
+ "resume": "Le tribunal parisien n’a retenu aucune offre de reprise du grand magasin. Selon l’avocat des salariés, la liquidation judiciaire sera annoncée le 11 janvier 2027.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Liquidation judiciaire",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Liquidation d’un grand magasin",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "La Citroën Ami vedette d'une comédie romantique de Noël sur TikTok créée avec l’IA",
+ "resume": "La Citroën Ami tient le premier rôle d’un micro-drama de Noël pour TikTok, conçu par BETC Fullsix, inspiré du manga et réalisé avec l’IA.",
+ "url": "https://www.larevuedudigital.com/la-citroen-ami-vedette-dune-comedie-romantique-de-noel-sur-tiktok-creee-avec-lia",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Création de contenu de marque",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Automobile et marketing",
+  "sous_theme": "Micro-drama de marque sur TikTok",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-19T05:11:47.969Z",
+ "titre": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+ "resume": "La FTC et le DOJ indiquent que les acquisitions combinant talents et technologie d’une autre entreprise doivent être soumises à un examen antitrust.",
+ "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+ "source": "The Verge",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Réglementation",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 2,
+  "secteur": "Technologies numériques",
+  "sous_theme": "Contrôle antitrust des acquisitions",
+  "utilite": 1
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-18T05:11:57.894Z",
