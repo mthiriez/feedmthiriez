@@ -2,10 +2,29 @@
  "meta": {
   "day": "Édition du 19 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-19T05:11:47.969Z",
-  "version": 53
+  "updated": "2026-12-20T05:13:32.309Z",
+  "version": 54
  },
  "items": [
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-20T05:13:32.309Z",
+ "titre": "Les magasins de Coopérative U réapprovisionnés en 100% automatisé par IA en 2027",
+ "resume": "Coopérative U automatisera à 100 % par IA le réapprovisionnement de ses magasins en 2027, sans intervention humaine, après un projet testé durant 2026, selon son PDG.",
+ "url": "https://www.larevuedudigital.com/les-magasins-de-cooperative-u-reapprovisionnes-en-100-automatise-par-ia-en-2027",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Déploiement de l’IA",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Grande distribution",
+  "sous_theme": "Automatisation du réapprovisionnement",
+  "utilite": 4
+ }
+},
 {
  "rubrique": "Commerce",
  "iso": "2026-12-19T05:11:47.969Z",
