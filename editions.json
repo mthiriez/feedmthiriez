@@ -2,10 +2,48 @@
  "meta": {
   "day": "Édition du 19 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-20T05:13:32.309Z",
-  "version": 54
+  "updated": "2026-12-21T05:12:54.718Z",
+  "version": 55
  },
  "items": [
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-21T05:12:54.718Z",
+ "titre": "IAS étend sa mesure de la visibilité et de l’IVT à Threads",
+ "resume": "IAS étend Total Media Quality pour Meta à la visibilité et au trafic invalide des publicités dans Threads, avec un reporting unifié dans IAS Signal.",
+ "url": "https://fr.themedialeader.com/ias-etend-sa-mesure-de-la-visibilite-et-de-livt-a-threads",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Extension d’une solution de mesure",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Mesure de visibilité et IVT",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-21T05:12:54.718Z",
+ "titre": "Media Buying Briefing: Agency leaders predict what to expect in 2027",
+ "resume": "Des dirigeants d’agences anticipent pour 2027 l’essor de l’IA agentique, des exigences de transparence et de rémunération aux résultats, ainsi que l’évolution des modèles d’achat média.",
+ "url": "https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Prospective sectorielle",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Agences médias et publicité numérique",
+  "sous_theme": "IA agentique et évolution des agences",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Commerce",
  "iso": "2026-12-20T05:13:32.309Z",
