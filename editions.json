@@ -2,10 +2,162 @@
  "meta": {
   "day": "Édition du 19 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-21T05:12:54.718Z",
-  "version": 55
+  "updated": "2026-12-22T05:14:08.139Z",
+  "version": 56
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Bonial lance « Bonial for Brands », une offre retail media",
+ "resume": "Bonial lance en France Bonial for Brands, une offre publicitaire de retail media permettant aux marques d’atteindre des audiences proches de l’achat.",
+ "url": "https://fr.themedialeader.com/bonial-lance-bonial-for-brands-une-offre-retail-media",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Lancement d’offre",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Retail media",
+  "sous_theme": "Offre publicitaire retail media",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Sam’s Club rolls out new ad options as e-commerce surges",
+ "resume": "Sam’s Club ajoute In-Club Showcase Media, inspiré des démonstrations en magasin, ainsi que des options publicitaires hors site, alors que son activité e-commerce progresse.",
+ "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462",
+ "source": "Marketing Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Lancement de formats publicitaires",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Grande distribution",
+  "sous_theme": "Formats publicitaires retail media",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+ "resume": "L’offre de 1,5 milliard de dollars d’AppLovin pour Criteo relance les interrogations sur le devenir des actifs IPONWEB, auparavant liés à FreeWheel, filiale de Comcast.",
+ "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse prospective",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Cession d’actifs adtech",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Advertisers are shifting from what consumers did to what households are likely to do next",
+ "resume": "L’analyse de Viamedia.ai propose de dépasser les signaux individuels de navigation (clics, recherches, pages consultées) pour anticiper les comportements futurs des foyers dans la publicité numérique.",
+ "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse prospective",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Publicité numérique",
+  "sous_theme": "Ciblage prédictif des foyers",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "64 % des Français refusent de confier leur paiement à un agent IA",
+ "resume": "L’enquête The Harris Poll pour Okta indique que 64 % des Français interrogés refusent de transmettre leurs informations de paiement à un agent IA.",
+ "url": "https://fr.themedialeader.com/64-des-francais-refusent-de-confier-leur-paiement-a-un-agent-ia",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Étude",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Paiement numérique",
+  "sous_theme": "Confiance dans les agents IA",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Kroger appoints EVP, CCO",
+ "resume": "Kroger nomme Mary Ellen Adcock vice-présidente exécutive et directrice commerciale, responsable des marques propres, de la fabrication, des pharmacies et des activités carburant.",
+ "url": "https://www.supermarketnews.com/executive-moves/kroger-appoints-evp-cco",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Nomination dirigeante",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Grande distribution",
+  "sous_theme": "Direction commerciale",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Renforcer la résilience des chaînes d'approvisionnement grâce à la technologie : les enseignements de l'industrie de la mode",
+ "resume": "Dans un commerce mondial volatil, l’industrie de la mode s’appuie sur les données, l’intelligence artificielle et la traçabilité pour renforcer la résilience de ses chaînes d’approvisionnement.",
+ "url": "https://www.journaldunet.com/intelligence-artificielle/1560623-renforcer-la-resilience-des-chaines-d-approvisionnement-grace-a-la-technologie-les-enseignements-de-l-industrie-de-la-mode",
+ "source": "Journal du Net",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse sectorielle",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Mode et habillement",
+  "sous_theme": "Résilience des chaînes d’approvisionnement",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-22T05:14:08.139Z",
+ "titre": "Piratages en série, Fnac Darty, Eurostar, E.Leclerc, Ikea et Cdiscount concernés",
+ "resume": "Fnac Darty, Eurostar, E.Leclerc, Ikea et Cdiscount ont reconnu des incidents pouvant exposer des données clients, des coordonnées aux mots de passe et informations de trajet.",
+ "url": "https://www.larevuedudigital.com/piratages-en-serie-fnac-darty-eurostar-e-leclerc-ikea-et-cdiscount-concernes",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Incident de cybersécurité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce et transport",
+  "sous_theme": "Fuites de données et cybersécurité",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Mesure",
  "iso": "2026-12-21T05:12:54.718Z",
