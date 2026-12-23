@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 19 décembre 2026",
+  "day": "Édition du 23 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-22T05:14:08.139Z",
-  "version": 56
+  "updated": "2026-12-23T05:11:35.455Z",
+  "version": 57
  },
  "items": [
+{
+ "rubrique": "Mesure",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "fifty-five obtient la certification Google Meridian au Royaume-Uni",
+ "resume": "fifty-five UK est certifié partenaire Google Meridian, l’outil open source de marketing mix modeling de Google, après la France en 2025 et 2026.",
+ "url": "https://fr.themedialeader.com/fifty-five-obtient-la-certification-google-meridian-au-royaume-uni",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce de certification",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Conseil en marketing digital et data",
+  "sous_theme": "Marketing mix modeling",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "Fashion’s AI shopping agents need a better brief from brands",
+ "resume": "Les agents d’achat IA peinent à recommander des vêtements lorsque les fiches produits se limitent à des caractéristiques descriptives ; les marques doivent enrichir leurs données contextuelles.",
+ "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse sur les données produit et l’IA",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Mode et commerce en ligne",
+  "sous_theme": "Données produit et agents IA",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "NGPA Solutions lance une offre GEO pour les marques agricoles",
+ "resume": "NGPA Solutions lance une offre de GEO destinée aux marques agricoles, pour mesurer et optimiser leur présence dans les réponses produites par les intelligences artificielles génératives.",
+ "url": "https://fr.themedialeader.com/ngpa-solutions-lance-une-offre-geo-pour-les-marques-agricoles",
+ "source": "The Media Leader FR",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Annonce de lancement d’une offre",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Marketing agricole et adtech",
+  "sous_theme": "Référencement dans les IA génératives",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "What marketers need to know about messaging as a media channel",
+ "resume": "Un contenu partenaire de Snap décrit le déplacement des usages sociaux des fils publics, vidéos et créateurs vers les conversations privées, et présente la messagerie comme canal média.",
+ "url": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Contenu partenaire sur le marketing",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Adtech et marketing digital",
+  "sous_theme": "Messagerie comme canal média",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "The PR package problem: How brands are rethinking influencer product sampling",
+ "resume": "Des marques affinent leurs envois de produits aux affiliés afin de limiter le gaspillage et d’augmenter les chances que les créateurs publient du contenu.",
+ "url": "https://www.modernretail.co/operations/pr-package-problem-influencer-product-sampling/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Article sur l’échantillonnage pour les influenceurs",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Marketing d’influence",
+  "sous_theme": "Envoi de produits aux créateurs",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "\"Je n'avais jamais vu un week-end aussi pourri\" : Noël peut-il aider les commerces vandalisés à se relever ?",
+ "resume": "Les manifestations ont pénalisé les commerces : le samedi précédant Noël, leur chiffre d’affaires reculait de 4 %, posant la question d’un rattrapage des ventes.",
+ "url": "https://www.franceinfo.fr/economie/commerce/je-n-avais-jamais-vu-un-week-end-aussi-pourri-noel-peut-il-aider-les-commerces-vandalises-a-se-relever_8340731.html#xtor=rss-3-%5beconomie%5d",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Article sur l’impact des manifestations sur les commerces",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Ventes de Noël après dégradations",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "Signet Jewelers’ chief operating, financial officer to exit",
+ "resume": "Joan Hilson, directrice des opérations et directrice financière de Signet Jewelers, quittera l’entreprise en mars ; le groupe a confirmé ses prévisions pour l’exercice 2027.",
+ "url": "https://www.retaildive.com/news/signet-jewelers-chief-operating-financial-officer-to-exit/886569",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Départ d’une dirigeante",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Départ de dirigeante financière",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-23T05:11:35.455Z",
+ "titre": "Les jouets d'occasion séduisent de plus en plus",
+ "resume": "À l’approche de Noël, le marché du jouet d’occasion progresse. Vinted et Leboncoin concentrent l’essentiel des ventes, tandis que d’autres acteurs cherchent à se positionner.",
+ "url": "https://www.franceinfo.fr/economie/les-jouets-d-occasion-seduisent-de-plus-en-plus_8340503.html#xtor=rss-3-%5beconomie%5d",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Article d’actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "Marché du jouet d’occasion",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-22T05:14:08.139Z",
