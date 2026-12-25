@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 24 décembre 2026",
+  "day": "Édition du 25 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-24T05:12:15.924Z",
-  "version": 58
+  "updated": "2026-12-25T05:46:55.911Z",
+  "version": 59
  },
  "items": [
+{
+ "rubrique": "Retail media",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+ "resume": "La publicité de Walmart progresse grâce à Vizio, Vibe.co et de nouveaux partenariats DSP, tandis qu’Amazon reste dominant et que des lacunes de mesure persistent.",
+ "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "publicité numérique",
+  "sous_theme": "médias de détail",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "Avec Noël, les casiers automatiques débordent de colis",
+ "resume": "À quelques heures de Noël, de nombreux cadeaux sont livrés dans des casiers automatiques accessibles jour et nuit, dont beaucoup arrivent à saturation.",
+ "url": "https://www.franceinfo.fr/economie/avec-noel-les-casiers-automatiques-debordent-de-colis_8342951.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "commerce",
+  "sous_theme": "livraison en casiers",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "No. 13: Kroger pulls Boar’s Head products from some locations",
+ "resume": "Kroger retire les produits Boar’s Head de certains magasins. Certains points de vente ne proposent désormais plus ces produits de charcuterie.",
+ "url": "https://www.supermarketnews.com/deli/will-kroger-pull-boar-s-head-products-from-all-locations-",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "distribution alimentaire",
+  "sous_theme": "offre de charcuterie",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+ "resume": "Le BHV Marais et son antenne de Parly 2 fermeront définitivement le 27 décembre au soir. Le grand magasin, en redressement judiciaire, doit être placé en liquidation judiciaire.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 5,
+  "secteur": "commerce",
+  "sous_theme": "fermeture de magasins",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+ "resume": "Un dépôt non expurgé du procès entre Entrepreneur et Meta cite des employés évoquant le risque que l’IA détourne le trafic des éditeurs, sans partage des bénéfices.",
+ "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+ "source": "The Verge",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 4,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "médias",
+  "sous_theme": "ia et éditeurs",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
+ "resume": "Un tribunal néerlandais ordonne à Meta d’arrêter la vente de ses lunettes connectées aux Pays-Bas, jugeant les garanties de confidentialité insuffisantes et le traitement des images contraire au RGPD.",
+ "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+ "source": "The Verge",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Réglementation",
+  "nouveaute": 4,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "technologies",
+  "sous_theme": "protection des données",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée",
+ "resume": "La loi pérennisant l’utilisation des titres-restaurant dans les supermarchés est promulguée ; elle prévoit aussi leur utilisation les dimanches et jours fériés.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Réglementation",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "commerce",
+  "sous_theme": "usage des titres-restaurant",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-25T05:46:55.000Z",
+ "titre": "The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling",
+ "resume": "Des dirigeants de l’économie des créateurs livrent leurs prévisions pour 2027 : baisse de l’engagement, créativité accrue et récits plus longs, ainsi que sujets d’infrastructure, de mesure et d’IA.",
+ "url": "https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "marketing",
+  "sous_theme": "économie des créateurs",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Commerce",
  "iso": "2026-12-24T05:12:15.000Z",
