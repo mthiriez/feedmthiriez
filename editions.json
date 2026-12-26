@@ -1,11 +1,125 @@
 {
  "meta": {
-  "day": "Édition du 25 décembre 2026",
+  "day": "Édition du 26 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-25T05:46:55.911Z",
-  "version": 59
+  "updated": "2026-12-26T05:47:37.876Z",
+  "version": 60
  },
  "items": [
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-26T05:47:37.000Z",
+ "titre": "No. 3: Publix will close a handful of locations",
+ "resume": "Publix fermera plusieurs points de vente, dont quatre en Floride et les autres en Géorgie et en Caroline du Sud, selon Supermarket News.",
+ "url": "https://www.supermarketnews.com/store-closings/publix-will-close-a-handful-of-locations",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Grande distribution",
+  "sous_theme": "fermetures de magasins",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-26T05:47:37.000Z",
+ "titre": "No. 9: Walmart continues to lose grocery market share",
+ "resume": "Dans son décompte de fin d’année, Supermarket News signale que Walmart continue de perdre des parts de marché alimentaires et se demande si ses rivaux pourront le rattraper.",
+ "url": "https://www.supermarketnews.com/grocery-trends-data/walmart-continues-to-lose-grocery-market-share",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Grande distribution",
+  "sous_theme": "parts de marché",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-26T05:47:37.000Z",
+ "titre": "La télévision contrainte de se transformer pour éviter de disparaître",
+ "resume": "L’annonce du rachat de M6 par TF1 illustre la pression de la vidéo à la demande et des réseaux sociaux sur la télévision linéaire et sa régulation.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 5,
+  "secteur": "Médias",
+  "sous_theme": "télévision",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-26T05:47:37.000Z",
+ "titre": "La fintech lyonnaise Wavo veut financer plus de stock dormant pour aider les start-up et PME du retail à se développer",
+ "resume": "Wavo intègre l’intelligence artificielle à son logiciel financier pour analyser la rotation des stocks et financer davantage de stock dormant chez les start-up et PME du retail.",
+ "url": "https://www.usine-digitale.fr/fintech/la-fintech-lyonnaise-wavo-veut-financer-plus-de-stock-dormant-pour-aider-les-start-up-et-pme-du-retail-a-se-developper.O63LBVB4M5GVDPFSBECAZYNZSI.html",
+ "source": "L'Usine Digitale",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Retail",
+  "sous_theme": "financement des stocks",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-26T05:47:37.000Z",
+ "titre": "“Ni panique, ni pause” : Comment réagir aux nouvelles menaces cyber liées à l’intelligence artificielle",
+ "resume": "Des pirates attribués par la France aux Gardiens de la révolution iraniens ont pris le contrôle de chambres froides de supermarchés et de congélateurs de plasma.",
+ "url": "https://www.usine-digitale.fr/les-experts-du-numerique/nouvelles-menaces-cyber-ni-panique-ni-pause.3LGEHQX4XBENHN4NWHC244CKU4.html",
+ "source": "L'Usine Digitale",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Retail",
+  "sous_theme": "cybersécurité",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-26T05:47:37.000Z",
+ "titre": "Revente de cadeaux de Noël : \"Plus d'un million de nouvelles annonces\" sur Leboncoin \"chaque année au moment des fêtes\", selon une étude",
+ "resume": "Une étude Ifop pour Leboncoin indique que plus d’un Français sur dix a déjà revendu un cadeau de Noël ; la plateforme anticipe plus d’un million d’annonces, notamment de jouets et d’électronique.",
+ "url": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "étude",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "revente",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "Retail media",
  "iso": "2026-12-25T05:46:55.000Z",
