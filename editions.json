@@ -1,11 +1,49 @@
 {
  "meta": {
-  "day": "Édition du 26 décembre 2026",
+  "day": "Édition du 27 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-26T05:47:37.876Z",
-  "version": 60
+  "updated": "2026-12-27T05:18:36.562Z",
+  "version": 61
  },
  "items": [
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-27T05:18:36.000Z",
+ "titre": "Champagne, foie gras, chocolat… Les commerçants renforcent la surveillance face aux vols durant les fêtes",
+ "resume": "À l’approche des fêtes, les commerçants font face à une recrudescence des vols, visant notamment champagne et foie gras ; certains utilisent l’intelligence artificielle pour sécuriser leurs magasins.",
+ "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/champagne-foie-gras-chocolat-les-commercants-renforcent-la-surveillance-face-aux-vols-durant-les-fetes_8345468.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "Vols en magasin",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Régulation",
+ "iso": "2026-12-27T05:18:36.000Z",
+ "titre": "L’Etat livre ses recommandations face aux attaques par IA agentique",
+ "resume": "Face à l’usage de l’IA agentique pour attaquer les systèmes d’information des entreprises, des organismes de l’État publient des recommandations de détection et de résistance.",
+ "url": "https://www.larevuedudigital.com/letat-livre-ses-recommandations-face-aux-attaques-par-ia-agentique",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Recommandations",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Cybersécurité",
+  "sous_theme": "Cyberattaques par IA",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Commerce",
  "iso": "2026-12-26T05:47:37.000Z",
