@@ -1,11 +1,125 @@
 {
  "meta": {
-  "day": "Édition du 27 décembre 2026",
+  "day": "Édition du 28 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-27T05:18:36.562Z",
-  "version": 61
+  "updated": "2026-12-28T05:13:48.307Z",
+  "version": 62
  },
  "items": [
+{
+ "rubrique": "IA",
+ "iso": "2026-12-28T05:13:48.000Z",
+ "titre": "A timeline of the major deals between publishers and AI tech companies in 2026",
+ "resume": "La rétrospective recense les principaux accords conclus en 2026 entre éditeurs et entreprises d’IA, alors que leurs relations commerciales se sont développées.",
+ "url": "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": false,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "IA",
+  "sous_theme": "Accords éditeurs IA",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-28T05:13:48.000Z",
+ "titre": "Publicis investment vet John Muszynski finally goes on the record before stepping down",
+ "resume": "John Muszynski, vétéran de l’achat média chez Publicis, partage avant son départ ses réflexions sur l’évolution de l’investissement média et les éléments restés inchangés en 40 ans.",
+ "url": "https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Interview",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Investissement média",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-28T05:13:48.000Z",
+ "titre": "Modern Retail+ Research: How content formats shape creator campaign performance",
+ "resume": "Les partenariats entre marques et créateurs se sont développés sur un an ; les formats les plus courants restent les publications sponsorisées et les produits offerts.",
+ "url": "https://www.modernretail.co/marketing/modern-retail-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Étude",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Marketing digital",
+  "sous_theme": "Marketing d’influence",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-28T05:13:48.000Z",
+ "titre": "The Modern Retail Dictionary, 2026 edition: The real meaning behind the industry’s most overused buzzwords",
+ "resume": "La huitième édition du dictionnaire de Modern Retail revient sur les termes les plus surutilisés dans le commerce en 2026, des contenus épisodiques au commerce agentique.",
+ "url": "https://www.modernretail.co/marketing/the-modern-retail-dictionary-2026-edition-the-real-meaning-behind-the-industrys-most-overused-buzzwords/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "Tendances du secteur",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-28T05:13:48.000Z",
+ "titre": "\"Comment on a pu laisser faire une chose pareille ?\" : à Paris, les adieux amers au BHV qui ferme définitivement ses portes",
+ "resume": "Le BHV a définitivement fermé à Paris le 27 décembre, après 170 ans d’existence, sur fond de difficultés depuis plusieurs années et de sentiment de gâchis.",
+ "url": "https://www.franceinfo.fr/france/ile-de-france/comment-on-a-pu-laisser-faire-une-chose-pareille-a-paris-les-adieux-amers-au-bhv-qui-ferme-definitivement-ses-portes_8346311.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 5,
+  "secteur": "Commerce",
+  "sous_theme": "Fermeture de grand magasin",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-28T05:13:48.000Z",
+ "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+ "resume": "Le grand magasin parisien, héritier du Bazar de l’Hôtel de Ville fondé en 1856, et le BHV Parly 2 ont définitivement fermé dimanche à 19 heures.",
+ "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+ "source": "Le Monde — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 5,
+  "secteur": "Commerce",
+  "sous_theme": "Fermeture de magasins",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "Commerce",
  "iso": "2026-12-27T05:18:36.000Z",
