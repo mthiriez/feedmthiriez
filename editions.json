@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 28 décembre 2026",
+  "day": "Édition du 29 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-28T05:13:48.307Z",
-  "version": 62
+  "updated": "2026-12-29T05:33:21.301Z",
+  "version": 63
  },
  "items": [
+{
+ "rubrique": "IA",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "Consumers hate AI ads. What if they can’t tell?",
+ "resume": "L’article interroge l’aversion des consommateurs pour les publicités liées à l’IA et la possibilité que leur origine ne soit pas identifiable.",
+ "url": "https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Publicité et adtech",
+  "sous_theme": "Publicité générée par IA",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "No. 1: Walmart closes stores in February",
+ "resume": "L’article signale que Walmart prévoit de fermer plusieurs magasins en février, dont deux établissements de son enseigne d’entrepôts Sam’s Club.",
+ "url": "https://www.supermarketnews.com/store-closings/walmart-closes-stores-in-february",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Brève",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "Fermetures de magasins",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "No. 4: Kroger overcharges in Ohio: report",
+ "resume": "Un rapport accuse l’enseigne Kroger de surfacturer des clients dans l’Ohio et de créer de la confusion chez les consommateurs.",
+ "url": "https://www.supermarketnews.com/grocery-operations/kroger-overcharges-in-ohio-report",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce – grande distribution alimentaire",
+  "sous_theme": "Prix et facturation",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "2026 was the year junk food got less junky",
+ "resume": "En 2026, les snacks et douceurs dits meilleurs pour la santé ont quitté les circuits de niche pour gagner Target et Walmart, portés par la demande d’options moins sucrées.",
+ "url": "https://www.modernretail.co/operations/2026-was-the-year-junk-food-got-less-junky/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce",
+  "sous_theme": "Snacks plus sains",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "With tech as an equalizer, how will independent agencies compete with holdcos in 2027?",
+ "resume": "Les agences médias indépendantes disposent de plusieurs leviers technologiques pour défendre, voire accroître, leur position face aux grands groupes, avec un risque de concurrence entre elles.",
+ "url": "https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Adtech",
+  "sous_theme": "Agences médias indépendantes",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "IA",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "Here are the biggest moments in AI for publishers across 2026",
+ "resume": "L’article revient sur les principaux événements de 2026 ayant modifié les relations entre éditeurs et IA, notamment les accords de licence et les changements de Google dans la recherche.",
+ "url": "https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Médias et édition",
+  "sous_theme": "IA et éditeurs",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less.",
+ "resume": "Hyundai maintient à 60 000 dollars le prix d’entrée de son SUV électrique IONIQ 9 pour 2027, tandis que sa finition haut de gamme devient moins chère.",
+ "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+ "source": "Electrek",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Brève",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Mobilité électrique",
+  "sous_theme": "Prix des véhicules électriques",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-29T05:33:21.000Z",
+ "titre": "A l'approche du réveillon 2027, Airbnb relance son dispositif anti-fêtes pour ses locations en France",
+ "resume": "Airbnb annonce renforcer en France son dispositif anti-fêtes pour le Nouvel An 2027 : analyse des réservations suspectes, blocage automatique et recommandations aux propriétaires.",
+ "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-l-approche-du-reveillon-2027-airbnb-relance-son-dispositif-anti-fetes-pour-ses-locations-en-france_8347478.html#xtor=RSS-3-%5Beconomie%5D",
+ "source": "franceinfo — Économie",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Brève",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Tourisme et hébergement",
+  "sous_theme": "Prévention des fêtes",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "IA",
  "iso": "2026-12-28T05:13:48.000Z",
