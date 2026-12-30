@@ -1,11 +1,87 @@
 {
  "meta": {
-  "day": "Édition du 29 décembre 2026",
+  "day": "Édition du 30 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-29T05:33:21.301Z",
-  "version": 63
+  "updated": "2026-12-30T05:13:35.471Z",
+  "version": 64
  },
  "items": [
+{
+ "rubrique": "IA",
+ "iso": "2026-12-30T05:13:35.471Z",
+ "titre": "OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future",
+ "resume": "L’essor des outils de visibilité IA d’OpenAI et Google interroge l’avenir des acteurs GEO, dont Profound, qui ont grandi avec la mesure des performances sans clic.",
+ "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 3,
+  "profondeur": 3,
+  "qualite_source": 4,
+  "secteur": "IA et adtech",
+  "sous_theme": "Outils de visibilité IA",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-30T05:13:35.471Z",
+ "titre": "BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed",
+ "resume": "BYD a inauguré sa 3 000e station Flash Charging sur autoroute. Son réseau mégawatt en expansion permet une recharge presque complète en environ neuf minutes.",
+ "url": "https://insideevs.com/news/820364/3000-byd-flash-charging-china/",
+ "source": "InsideEVs",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Mobilité électrique",
+  "sous_theme": "Réseau de recharge mégawatt",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-30T05:13:35.471Z",
+ "titre": "How TikTok Shop earned its credibility in 2026",
+ "resume": "L’article examine comment TikTok Shop a gagné en crédibilité auprès des marques, passant d’un canal difficile à faire adopter à une plateforme désormais largement utilisée.",
+ "url": "https://www.modernretail.co/operations/how-tiktok-shop-earned-its-credibility-in-2026/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce – social commerce",
+  "sous_theme": "Crédibilité de TikTok Shop",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-30T05:13:35.471Z",
+ "titre": "Canal+ victime d’une fuite de données chez Isoskèle, filiale marketing de La Poste",
+ "resume": "Canal+ a averti ses abonnés que leurs données personnelles pourraient avoir été dérobées lors d’une cyberattaque visant Isoskèle, filiale marketing et data du groupe La Poste.",
+ "url": "https://www.larevuedudigital.com/canal-victime-dune-fuite-de-donnees-chez-isoskele-filiale-marketing-de-la-poste/",
+ "source": "La Revue du Digital",
+ "lang": "fr",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 4,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Médias et édition",
+  "sous_theme": "Fuite de données clients",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "IA",
  "iso": "2026-12-29T05:33:21.000Z",
