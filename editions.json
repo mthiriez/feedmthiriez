@@ -1,11 +1,163 @@
 {
  "meta": {
-  "day": "Édition du 30 décembre 2026",
+  "day": "Édition du 31 décembre 2026",
   "sources_count": 35,
-  "updated": "2026-12-30T05:13:35.471Z",
+  "updated": "2026-12-31T05:15:30.052Z",
   "version": 64
  },
  "items": [
+{
+ "rubrique": "IA",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "How agentic commerce could shake out in 2027",
+ "resume": "L’article examine les perspectives du commerce agentique en 2027, alors que les entreprises investissent fortement dans les agents d’IA, mais que l’adoption grand public reste éloignée.",
+ "url": "https://www.modernretail.co/technology/how-agentic-commerce-could-shake-out-in-2027/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+ "source": "Modern Retail",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Adoption du commerce agentique",
+  "utilite": 4
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+ "resume": "DXL annule sa fusion avec le groupe de prêt-à-porter grandes tailles FullBeauty, un rapprochement espéré bénéfique face aux perturbations du marché liées aux médicaments GLP-1.",
+ "url": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/",
+ "source": "Retail Dive",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Commerce habillement",
+  "sous_theme": "Fusion dans le prêt-à-porter grandes tailles",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Adtech",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+ "resume": "AppLovin est présenté comme passé d’emblème de l’adtech à prétendant à dominer Madison Avenue, dans une année 2026 marquée par des rachats de plusieurs milliards, des litiges et des enquêtes gouvernementales.",
+ "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Technologie publicitaire",
+  "sous_theme": "Expansion d’AppLovin vers Madison Avenue",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Contenus",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "Why 2026 was the year of branded entertainment",
+ "resume": "En 2026, les marques ont misé sur les podcasts, micro-séries et films pour capter l’attention, alors que les publicités perdaient de leur impact et que l’IA remodelait la découverte.",
+ "url": "https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 3,
+  "profondeur": 2,
+  "qualite_source": 4,
+  "secteur": "Marketing de marque",
+  "sous_theme": "Divertissement de marque",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+ "resume": "BYD prévoit jusqu’à 300 stations Flash Charging en Espagne d’ici 2028, avec une puissance pouvant atteindre 1 500 kW et capables de faire l’appoint en cinq minutes.",
+ "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+ "source": "Electrek",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Mobilité électrique",
+  "sous_theme": "Déploiement de recharge ultra-rapide",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Commerce",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "No. 5: New Trader Joe’s locations are released",
+ "resume": "L’article signale de nouvelles implantations de Trader Joe’s, avec trois magasins qui seraient en préparation dans différentes régions des États-Unis.",
+ "url": "https://www.supermarketnews.com/new-stores/new-trader-joe-s-locations-are-released",
+ "source": "Supermarket News",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Commerce de détail",
+  "sous_theme": "Ouvertures de magasins alimentaires",
+  "utilite": 2
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "EV predictions for 2027: China nears 90%, US bets on Ford and Rivian",
+ "resume": "L’auteur prévoit que les voitures rechargeables approcheront 90 % des ventes neuves chinoises fin 2027 et cite les paris américains autour de Rivian, Ford et Tesla.",
+ "url": "https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2/",
+ "source": "Electrek",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 2,
+  "qualite_source": 3,
+  "secteur": "Automobile électrique",
+  "sous_theme": "Prévisions véhicules électriques 2027",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2026-12-31T05:15:30.052Z",
+ "titre": "China's Car Market Is Crashing. Now, It's Bringing An EV Incentive Back",
+ "resume": "Les constructeurs chinois pourraient progresser à l’international, tandis que les perspectives nationales sont mauvaises et qu’une incitation liée aux véhicules électriques revient.",
+ "url": "https://insideevs.com/news/820525/china-new-ev-incentive-2027/",
+ "source": "InsideEVs",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Actualité",
+  "nouveaute": 3,
+  "profondeur": 1,
+  "qualite_source": 3,
+  "secteur": "Automobile électrique",
+  "sous_theme": "Incitations aux véhicules électriques",
+  "utilite": 2
+ }
+},
 {
  "rubrique": "IA",
  "iso": "2026-12-30T05:13:35.471Z",
