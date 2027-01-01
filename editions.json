@@ -1,11 +1,49 @@
 {
  "meta": {
-  "day": "Édition du 31 décembre 2026",
+  "day": "Édition du 1er janvier 2027",
   "sources_count": 35,
-  "updated": "2026-12-31T05:15:30.052Z",
-  "version": 65
+  "updated": "2027-01-01T05:12:13.266Z",
+  "version": 66
  },
  "items": [
+{
+ "rubrique": "IA",
+ "iso": "2027-01-01T05:12:13.266Z",
+ "titre": "Why indie agencies are handing over their operation to AI agents",
+ "resume": "De petites agences marketing adoptent des agents d’intelligence artificielle pour automatiser une partie de leurs opérations et gérer davantage de clients, malgré les risques associés.",
+ "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+ "source": "Digiday",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Publicité et marketing",
+  "sous_theme": "Agents IA en agence",
+  "utilite": 3
+ }
+},
+{
+ "rubrique": "Recharge",
+ "iso": "2027-01-01T05:12:13.266Z",
+ "titre": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+ "resume": "À partir de 2027, la recharge des véhicules électriques devrait gagner en rapidité, avec des stations plus vastes et davantage de bornes dans des lieux commerciaux.",
+ "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+ "source": "InsideEVs",
+ "lang": "en",
+ "a_retenir": true,
+ "attrs": {
+  "nature": "Analyse",
+  "nouveaute": 2,
+  "profondeur": 1,
+  "qualite_source": 4,
+  "secteur": "Recharge de véhicules électriques",
+  "sous_theme": "Infrastructures de recharge",
+  "utilite": 3
+ }
+},
 {
  "rubrique": "IA",
  "iso": "2026-12-31T05:15:30.052Z",
